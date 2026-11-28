@@ -1,0 +1,120 @@
+[
+  {
+    "kind": "photo",
+    "source": "photo1.jpg",
+    "title": "Sneha",
+    "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+    "width": 900,
+    "height": 1200,
+    "objectPosition": "50% 35%",
+    "headBoxes": [
+      [
+        0.2,
+        0.16,
+        0.76,
+        0.58
+      ]
+    ],
+    "bytes": 186237,
+    "quality": 82,
+    "sha256": "0315865cde37f207f88976f48599e2b3291ab01f7c8c31c6ba63097f231a677f"
+  },
+  {
+    "kind": "photo",
+    "source": "photo2.jpg",
+    "title": "Sanghpal",
+    "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+    "width": 900,
+    "height": 1200,
+    "objectPosition": "50% 32%",
+    "headBoxes": [
+      [
+        0.25,
+        0.13,
+        0.77,
+        0.58
+      ]
+    ],
+    "bytes": 131058,
+    "quality": 82,
+    "sha256": "9e1e531622faa6e67e48a6556052a222141140cb97530ad62804b4ed494a9080"
+  },
+  {
+    "kind": "photo",
+    "source": "photo3.jpg",
+    "title": "Garden portrait",
+    "alt": "AI-generated watercolor of Sneha and Sanghpal together in an imagined botanical garden",
+    "width": 1200,
+    "height": 800,
+    "objectPosition": "50% 50%",
+    "headBoxes": [
+      [
+        0.23,
+        0.18,
+        0.45,
+        0.55
+      ],
+      [
+        0.42,
+        0.06,
+        0.63,
+        0.44
+      ]
+    ],
+    "bytes": 195838,
+    "quality": 82,
+    "sha256": "2b68ab75b7b49f8cd320815c2c1e6e785b9c38b0fddc3c6e8e429c1ce0022f4f"
+  },
+  {
+    "kind": "photo",
+    "source": "photo4.jpg",
+    "title": "The garden walk",
+    "alt": "AI-generated full-length painting of Sneha and Sanghpal on an imagined garden path",
+    "width": 900,
+    "height": 1200,
+    "objectPosition": "50% 50%",
+    "headBoxes": [
+      [
+        0.28,
+        0.1,
+        0.46,
+        0.27
+      ],
+      [
+        0.47,
+        0.055,
+        0.64,
+        0.23
+      ]
+    ],
+    "bytes": 231272,
+    "quality": 82,
+    "sha256": "98d1081120de50332421d672920fa89b6522bdf9d1d89692c0fe93fbfd768825"
+  },
+  {
+    "kind": "photo",
+    "source": "photo5.jpg",
+    "title": "Together",
+    "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+    "width": 900,
+    "height": 1200,
+    "objectPosition": "50% 35%",
+    "headBoxes": [
+      [
+        0.13,
+        0.25,
+        0.45,
+        0.53
+      ],
+      [
+        0.44,
+        0.175,
+        0.755,
+        0.45
+      ]
+    ],
+    "bytes": 176587,
+    "quality": 82,
+    "sha256": "30a6374a6c64a6221b6ee5337ace8df4b7092ff28b44a8ab1eca51bc4bccd71f"
+  }
+]

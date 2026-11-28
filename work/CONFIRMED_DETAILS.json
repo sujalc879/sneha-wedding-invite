@@ -26,7 +26,7 @@
     "Bride outfit": "",
     "Groom outfit": "",
     "Demo label": "Invitation preview",
-    "Demo notice": "Illustrations shown in place of photos."
+    "Demo notice": "AI-generated artwork based on supplied photos."
   },
   "functions": [
     {
@@ -75,7 +75,7 @@
     "Maps search URLs are derived from the exact provided address strings. They are not user-supplied place-pin links and have not been independently verified.",
     "Initials s&s and fixed offset +05:30 are retained from the existing details; no initials were supplied in the screenshot.",
     "Unconfirmed demo Mehndi, bios, dress codes, blessing, family lines and personal quotes were removed with user approval.",
-    "No real couple photos have been supplied. Previously approved original illustrations remain temporarily.",
+    "Five source photographs supplied; the user requested generated couple artwork, labeled as AI-generated.",
     "Timed calendar events end after three hours; Wedding is date-only and tentative with exclusive next-day end."
   ],
   "sourceNames": {

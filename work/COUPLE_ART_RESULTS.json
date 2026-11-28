@@ -1,0 +1,1321 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Names, pending wedding time, events/calendar, midnight IST countdown, envelope and hold-lantern configuration unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "All five original photographs remain byte-for-byte unchanged in Downloads and the private archive",
+      "status": "PASS"
+    },
+    {
+      "name": "Five progressive JPEG artworks under 250KB each; no EXIF/ICC/comments; 1200px limit and face-safe 1200x630 OG artwork under 300KB",
+      "status": "PASS"
+    },
+    {
+      "name": "All five artworks are configured and labeled as AI-generated; temporary fictional characters/labels removed",
+      "status": "PASS"
+    },
+    {
+      "name": "360x800: all eight portrait/album/footer placements load with explicit sizes, honest alt text, no filters, face/head boxes intact, 44px controls and no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: all eight portrait/album/footer placements load with explicit sizes, honest alt text, no filters, face/head boxes intact, 44px controls and no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "430x932: all eight portrait/album/footer placements load with explicit sizes, honest alt text, no filters, face/head boxes intact, 44px controls and no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "768x1024: all eight portrait/album/footer placements load with explicit sizes, honest alt text, no filters, face/head boxes intact, 44px controls and no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: all eight portrait/album/footer placements load with explicit sizes, honest alt text, no filters, face/head boxes intact, 44px controls and no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Five-image lightbox shows full artwork, wraps arrows, supports next/previous, traps/restores focus and unlocks scroll on Escape",
+      "status": "PASS"
+    },
+    {
+      "name": "Touch opens the artwork gallery, swipe advances and close returns to the album",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced motion displays all artwork without running decorative animations",
+      "status": "PASS"
+    },
+    {
+      "name": "No JavaScript errors, broken images or failed non-font requests",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "sizes": [
+    {
+      "size": {
+        "width": 360,
+        "height": 800
+      },
+      "metrics": {
+        "width": 360,
+        "scrollWidth": 345,
+        "small": [],
+        "tiny": [],
+        "images": [
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 268,
+            "height": 328,
+            "display": {
+              "width": 268,
+              "height": 328,
+              "left": 38.5,
+              "right": 306.5
+            },
+            "heads": [
+              {
+                "left": 53.6,
+                "top": 46.90666666666667,
+                "right": 203.68,
+                "bottom": 196.98666666666665
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 268,
+            "height": 328,
+            "display": {
+              "width": 268,
+              "height": 328,
+              "left": 38.5,
+              "right": 306.5
+            },
+            "heads": [
+              {
+                "left": 67,
+                "top": 37.06666666666667,
+                "right": 206.36,
+                "bottom": 197.86666666666665
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo3.jpg",
+            "loaded": true,
+            "alt": "AI-generated watercolor of Sneha and Sanghpal together in an imagined botanical garden",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 279,
+            "height": 186,
+            "display": {
+              "width": 279,
+              "height": 186,
+              "left": 33,
+              "right": 312
+            },
+            "heads": [
+              {
+                "left": 64.17,
+                "top": 33.48,
+                "right": 125.55,
+                "bottom": 102.30000000000001
+              },
+              {
+                "left": 117.17999999999999,
+                "top": 11.16,
+                "right": 175.77,
+                "bottom": 81.84
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo4.jpg",
+            "loaded": true,
+            "alt": "AI-generated full-length painting of Sneha and Sanghpal on an imagined garden path",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 279,
+            "height": 372,
+            "display": {
+              "width": 279,
+              "height": 372,
+              "left": 33,
+              "right": 312
+            },
+            "heads": [
+              {
+                "left": 78.12,
+                "top": 37.2,
+                "right": 128.34,
+                "bottom": 100.44000000000001
+              },
+              {
+                "left": 131.13,
+                "top": 20.46,
+                "right": 178.56,
+                "bottom": 85.56
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 279,
+            "height": 372,
+            "display": {
+              "width": 279,
+              "height": 372,
+              "left": 33,
+              "right": 312
+            },
+            "heads": [
+              {
+                "left": 36.27,
+                "top": 93,
+                "right": 125.55,
+                "bottom": 197.16
+              },
+              {
+                "left": 122.76,
+                "top": 65.1,
+                "right": 210.645,
+                "bottom": 167.4
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 279,
+            "height": 372,
+            "display": {
+              "width": 279,
+              "height": 372,
+              "left": 33,
+              "right": 312
+            },
+            "heads": [
+              {
+                "left": 55.800000000000004,
+                "top": 59.52,
+                "right": 212.04,
+                "bottom": 215.76
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 279,
+            "height": 372,
+            "display": {
+              "width": 279,
+              "height": 372,
+              "left": 33,
+              "right": 312
+            },
+            "heads": [
+              {
+                "left": 69.75,
+                "top": 48.36,
+                "right": 214.83,
+                "bottom": 215.76
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 178,
+            "height": 198,
+            "display": {
+              "width": 178,
+              "height": 198,
+              "left": 83.5,
+              "right": 261.5
+            },
+            "heads": [
+              {
+                "left": 23.14,
+                "top": 47.53333333333333,
+                "right": 80.10000000000001,
+                "bottom": 113.98666666666668
+              },
+              {
+                "left": 78.32000000000001,
+                "top": 29.733333333333327,
+                "right": 134.39000000000001,
+                "bottom": 95.00000000000001
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "small": [],
+        "tiny": [],
+        "images": [
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 268,
+            "height": 328,
+            "display": {
+              "width": 268,
+              "height": 328,
+              "left": 53.5,
+              "right": 321.5
+            },
+            "heads": [
+              {
+                "left": 53.6,
+                "top": 46.90666666666667,
+                "right": 203.68,
+                "bottom": 196.98666666666665
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 268,
+            "height": 328,
+            "display": {
+              "width": 268,
+              "height": 328,
+              "left": 53.5,
+              "right": 321.5
+            },
+            "heads": [
+              {
+                "left": 67,
+                "top": 37.06666666666667,
+                "right": 206.36,
+                "bottom": 197.86666666666665
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo3.jpg",
+            "loaded": true,
+            "alt": "AI-generated watercolor of Sneha and Sanghpal together in an imagined botanical garden",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 309,
+            "height": 206,
+            "display": {
+              "width": 309,
+              "height": 206,
+              "left": 33,
+              "right": 342
+            },
+            "heads": [
+              {
+                "left": 71.07000000000001,
+                "top": 37.08,
+                "right": 139.05,
+                "bottom": 113.30000000000001
+              },
+              {
+                "left": 129.78,
+                "top": 12.36,
+                "right": 194.67,
+                "bottom": 90.64
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo4.jpg",
+            "loaded": true,
+            "alt": "AI-generated full-length painting of Sneha and Sanghpal on an imagined garden path",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 309,
+            "height": 412,
+            "display": {
+              "width": 309,
+              "height": 412,
+              "left": 33,
+              "right": 342
+            },
+            "heads": [
+              {
+                "left": 86.52000000000001,
+                "top": 41.2,
+                "right": 142.14000000000001,
+                "bottom": 111.24000000000001
+              },
+              {
+                "left": 145.23,
+                "top": 22.66,
+                "right": 197.76,
+                "bottom": 94.76
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 309,
+            "height": 412,
+            "display": {
+              "width": 309,
+              "height": 412,
+              "left": 33,
+              "right": 342
+            },
+            "heads": [
+              {
+                "left": 40.17,
+                "top": 103,
+                "right": 139.05,
+                "bottom": 218.36
+              },
+              {
+                "left": 135.96,
+                "top": 72.1,
+                "right": 233.295,
+                "bottom": 185.4
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 309,
+            "height": 412,
+            "display": {
+              "width": 309,
+              "height": 412,
+              "left": 33,
+              "right": 342
+            },
+            "heads": [
+              {
+                "left": 61.800000000000004,
+                "top": 65.92,
+                "right": 234.84,
+                "bottom": 238.95999999999998
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 309,
+            "height": 412,
+            "display": {
+              "width": 309,
+              "height": 412,
+              "left": 33,
+              "right": 342
+            },
+            "heads": [
+              {
+                "left": 77.25,
+                "top": 53.56,
+                "right": 237.93,
+                "bottom": 238.95999999999998
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 178,
+            "height": 198,
+            "display": {
+              "width": 178,
+              "height": 198,
+              "left": 98.5,
+              "right": 276.5
+            },
+            "heads": [
+              {
+                "left": 23.14,
+                "top": 47.53333333333333,
+                "right": 80.10000000000001,
+                "bottom": 113.98666666666668
+              },
+              {
+                "left": 78.32000000000001,
+                "top": 29.733333333333327,
+                "right": 134.39000000000001,
+                "bottom": 95.00000000000001
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "metrics": {
+        "width": 430,
+        "scrollWidth": 415,
+        "small": [],
+        "tiny": [],
+        "images": [
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 268,
+            "height": 328,
+            "display": {
+              "width": 268,
+              "height": 328,
+              "left": 73.5,
+              "right": 341.5
+            },
+            "heads": [
+              {
+                "left": 53.6,
+                "top": 46.90666666666667,
+                "right": 203.68,
+                "bottom": 196.98666666666665
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 268,
+            "height": 328,
+            "display": {
+              "width": 268,
+              "height": 328,
+              "left": 73.5,
+              "right": 341.5
+            },
+            "heads": [
+              {
+                "left": 67,
+                "top": 37.06666666666667,
+                "right": 206.36,
+                "bottom": 197.86666666666665
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo3.jpg",
+            "loaded": true,
+            "alt": "AI-generated watercolor of Sneha and Sanghpal together in an imagined botanical garden",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 312,
+            "height": 208,
+            "display": {
+              "width": 312,
+              "height": 208,
+              "left": 51.5,
+              "right": 363.5
+            },
+            "heads": [
+              {
+                "left": 71.76,
+                "top": 37.44,
+                "right": 140.4,
+                "bottom": 114.4
+              },
+              {
+                "left": 131.04,
+                "top": 12.48,
+                "right": 196.56,
+                "bottom": 91.52
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo4.jpg",
+            "loaded": true,
+            "alt": "AI-generated full-length painting of Sneha and Sanghpal on an imagined garden path",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 312,
+            "height": 416,
+            "display": {
+              "width": 312,
+              "height": 416,
+              "left": 51.5,
+              "right": 363.5
+            },
+            "heads": [
+              {
+                "left": 87.36000000000001,
+                "top": 41.6,
+                "right": 143.52,
+                "bottom": 112.32000000000001
+              },
+              {
+                "left": 146.64,
+                "top": 22.88,
+                "right": 199.68,
+                "bottom": 95.68
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 312,
+            "height": 416,
+            "display": {
+              "width": 312,
+              "height": 416,
+              "left": 51.5,
+              "right": 363.5
+            },
+            "heads": [
+              {
+                "left": 40.56,
+                "top": 104,
+                "right": 140.4,
+                "bottom": 220.48000000000002
+              },
+              {
+                "left": 137.28,
+                "top": 72.8,
+                "right": 235.56,
+                "bottom": 187.20000000000002
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 312,
+            "height": 416,
+            "display": {
+              "width": 312,
+              "height": 416,
+              "left": 51.5,
+              "right": 363.5
+            },
+            "heads": [
+              {
+                "left": 62.400000000000006,
+                "top": 66.56,
+                "right": 237.12,
+                "bottom": 241.27999999999997
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 312,
+            "height": 416,
+            "display": {
+              "width": 312,
+              "height": 416,
+              "left": 51.5,
+              "right": 363.5
+            },
+            "heads": [
+              {
+                "left": 78,
+                "top": 54.08,
+                "right": 240.24,
+                "bottom": 241.27999999999997
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 178,
+            "height": 198,
+            "display": {
+              "width": 178,
+              "height": 198,
+              "left": 118.5,
+              "right": 296.5
+            },
+            "heads": [
+              {
+                "left": 23.14,
+                "top": 47.53333333333333,
+                "right": 80.10000000000001,
+                "bottom": 113.98666666666668
+              },
+              {
+                "left": 78.32000000000001,
+                "top": 29.733333333333327,
+                "right": 134.39000000000001,
+                "bottom": 95.00000000000001
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 768,
+        "height": 1024
+      },
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "small": [],
+        "tiny": [],
+        "images": [
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 275,
+            "height": 348,
+            "display": {
+              "width": 274.5,
+              "height": 348,
+              "left": 41,
+              "right": 315.5
+            },
+            "heads": [
+              {
+                "left": 54.900000000000006,
+                "top": 52.260000000000005,
+                "right": 208.62,
+                "bottom": 205.97999999999996
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 275,
+            "height": 348,
+            "display": {
+              "width": 274.5,
+              "height": 348,
+              "left": 437.5,
+              "right": 712
+            },
+            "heads": [
+              {
+                "left": 68.625,
+                "top": 41.82,
+                "right": 211.365,
+                "bottom": 206.51999999999998
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo3.jpg",
+            "loaded": true,
+            "alt": "AI-generated watercolor of Sneha and Sanghpal together in an imagined botanical garden",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 655,
+            "height": 437,
+            "display": {
+              "width": 655,
+              "height": 436.65625,
+              "left": 49,
+              "right": 704
+            },
+            "heads": [
+              {
+                "left": 150.65000000000003,
+                "top": 78.59479166666668,
+                "right": 294.75,
+                "bottom": 240.16145833333334
+              },
+              {
+                "left": 275.1,
+                "top": 26.19479166666668,
+                "right": 412.65,
+                "bottom": 192.128125
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo4.jpg",
+            "loaded": true,
+            "alt": "AI-generated full-length painting of Sneha and Sanghpal on an imagined garden path",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 302,
+            "height": 402,
+            "display": {
+              "width": 301.5,
+              "height": 402,
+              "left": 49,
+              "right": 350.5
+            },
+            "heads": [
+              {
+                "left": 84.42,
+                "top": 40.2,
+                "right": 138.69,
+                "bottom": 108.54
+              },
+              {
+                "left": 141.70499999999998,
+                "top": 22.11,
+                "right": 192.96,
+                "bottom": 92.46000000000001
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 302,
+            "height": 402,
+            "display": {
+              "width": 301.5,
+              "height": 402,
+              "left": 402.5,
+              "right": 704
+            },
+            "heads": [
+              {
+                "left": 39.195,
+                "top": 100.5,
+                "right": 135.675,
+                "bottom": 213.06
+              },
+              {
+                "left": 132.66,
+                "top": 70.35,
+                "right": 227.6325,
+                "bottom": 180.9
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 302,
+            "height": 402,
+            "display": {
+              "width": 301.5,
+              "height": 402,
+              "left": 49,
+              "right": 350.5
+            },
+            "heads": [
+              {
+                "left": 60.300000000000004,
+                "top": 64.32000000000001,
+                "right": 229.14000000000001,
+                "bottom": 233.16
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 302,
+            "height": 402,
+            "display": {
+              "width": 301.5,
+              "height": 402,
+              "left": 402.5,
+              "right": 704
+            },
+            "heads": [
+              {
+                "left": 75.375,
+                "top": 52.260000000000005,
+                "right": 232.155,
+                "bottom": 233.16
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 178,
+            "height": 198,
+            "display": {
+              "width": 178,
+              "height": 198,
+              "left": 287.5,
+              "right": 465.5
+            },
+            "heads": [
+              {
+                "left": 23.14,
+                "top": 47.53333333333333,
+                "right": 80.10000000000001,
+                "bottom": 113.98666666666668
+              },
+              {
+                "left": 78.32000000000001,
+                "top": 29.733333333333327,
+                "right": 134.39000000000001,
+                "bottom": 95.00000000000001
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          }
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "small": [],
+        "tiny": [],
+        "images": [
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 278,
+            "height": 348,
+            "display": {
+              "width": 278,
+              "height": 348,
+              "left": 343.5,
+              "right": 621.5
+            },
+            "heads": [
+              {
+                "left": 55.6,
+                "top": 51.37333333333335,
+                "right": 211.28,
+                "bottom": 207.0533333333333
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 278,
+            "height": 348,
+            "display": {
+              "width": 278,
+              "height": 348,
+              "left": 803.5,
+              "right": 1081.5
+            },
+            "heads": [
+              {
+                "left": 69.5,
+                "top": 40.93333333333334,
+                "right": 214.06,
+                "bottom": 207.7333333333333
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo3.jpg",
+            "loaded": true,
+            "alt": "AI-generated watercolor of Sneha and Sanghpal together in an imagined botanical garden",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 822,
+            "height": 548,
+            "display": {
+              "width": 822,
+              "height": 548,
+              "left": 301.5,
+              "right": 1123.5
+            },
+            "heads": [
+              {
+                "left": 189.05999999999997,
+                "top": 98.64,
+                "right": 369.9,
+                "bottom": 301.40000000000003
+              },
+              {
+                "left": 345.23999999999995,
+                "top": 32.879999999999995,
+                "right": 517.8600000000001,
+                "bottom": 241.12
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo4.jpg",
+            "loaded": true,
+            "alt": "AI-generated full-length painting of Sneha and Sanghpal on an imagined garden path",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 385,
+            "height": 513,
+            "display": {
+              "width": 385,
+              "height": 513.328125,
+              "left": 301.5,
+              "right": 686.5
+            },
+            "heads": [
+              {
+                "left": 107.80000000000001,
+                "top": 51.3307291666667,
+                "right": 177.1,
+                "bottom": 138.59739583333337
+              },
+              {
+                "left": 180.95,
+                "top": 28.230729166666702,
+                "right": 246.4,
+                "bottom": 118.06406250000002
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 385,
+            "height": 513,
+            "display": {
+              "width": 385,
+              "height": 513.328125,
+              "left": 738.5,
+              "right": 1123.5
+            },
+            "heads": [
+              {
+                "left": 50.050000000000004,
+                "top": 128.33151041666667,
+                "right": 173.25,
+                "bottom": 272.06484375
+              },
+              {
+                "left": 169.4,
+                "top": 89.83151041666667,
+                "right": 290.675,
+                "bottom": 230.99817708333333
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo1.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha in a burgundy sari with gold earrings",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 385,
+            "height": 513,
+            "display": {
+              "width": 385,
+              "height": 513.328125,
+              "left": 301.5,
+              "right": 686.5
+            },
+            "heads": [
+              {
+                "left": 77,
+                "top": 82.13151041666669,
+                "right": 292.6,
+                "bottom": 297.73151041666665
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo2.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sanghpal in an ivory shirt",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 385,
+            "height": 513,
+            "display": {
+              "width": 385,
+              "height": 513.328125,
+              "left": 738.5,
+              "right": 1123.5
+            },
+            "heads": [
+              {
+                "left": 96.25,
+                "top": 66.73166666666668,
+                "right": 296.45,
+                "bottom": 297.7316666666666
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          },
+          {
+            "filename": "photo5.jpg",
+            "loaded": true,
+            "alt": "AI-generated painted portrait of Sneha and Sanghpal smiling together",
+            "loading": "lazy",
+            "decoding": "async",
+            "width": 178,
+            "height": 198,
+            "display": {
+              "width": 178,
+              "height": 198,
+              "left": 623.5,
+              "right": 801.5
+            },
+            "heads": [
+              {
+                "left": 23.14,
+                "top": 47.53333333333333,
+                "right": 80.10000000000001,
+                "bottom": 113.98666666666668
+              },
+              {
+                "left": 78.32000000000001,
+                "top": 29.733333333333327,
+                "right": 134.39000000000001,
+                "bottom": 95.00000000000001
+              }
+            ],
+            "fit": "cover",
+            "filter": "none"
+          }
+        ]
+      }
+    }
+  ],
+  "screens": [
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/art-couple-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/art-album-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/art-site-footer-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/art-couple-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/art-album-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/art-site-footer-1440.jpg"
+  ],
+  "metadata": [
+    {
+      "file": "og.jpg",
+      "width": 1200,
+      "height": 630,
+      "exif": false,
+      "icc": false,
+      "comment": false,
+      "progressive": true,
+      "bytes": 153761
+    },
+    {
+      "file": "photo1.jpg",
+      "width": 900,
+      "height": 1200,
+      "exif": false,
+      "icc": false,
+      "comment": false,
+      "progressive": true,
+      "bytes": 186237
+    },
+    {
+      "file": "photo2.jpg",
+      "width": 900,
+      "height": 1200,
+      "exif": false,
+      "icc": false,
+      "comment": false,
+      "progressive": true,
+      "bytes": 131058
+    },
+    {
+      "file": "photo3.jpg",
+      "width": 1200,
+      "height": 800,
+      "exif": false,
+      "icc": false,
+      "comment": false,
+      "progressive": true,
+      "bytes": 195838
+    },
+    {
+      "file": "photo4.jpg",
+      "width": 900,
+      "height": 1200,
+      "exif": false,
+      "icc": false,
+      "comment": false,
+      "progressive": true,
+      "bytes": 231272
+    },
+    {
+      "file": "photo5.jpg",
+      "width": 900,
+      "height": 1200,
+      "exif": false,
+      "icc": false,
+      "comment": false,
+      "progressive": true,
+      "bytes": 176587
+    }
+  ]
+}

@@ -32,7 +32,7 @@ Source: supplied screenshot and user clarification on 28 November 2026. This fil
 | Bride outfit |  |
 | Groom outfit |  |
 | Demo label | Invitation preview |
-| Demo notice | Illustrations shown in place of photos. |
+| Demo notice | AI-generated artwork based on supplied photos. |
 
 ## Functions
 
@@ -44,7 +44,17 @@ Source: supplied screenshot and user clarification on 28 November 2026. This fil
 
 ## Photos
 
-No real couple photos supplied. The previously approved original inline SVG illustrations remain temporarily; replace them after photos are provided.
+Five couple photographs supplied on 28 November 2026 and archived unchanged in originals/. The user requested AI-generated artwork based on these references, styled for the website. Generated portraits replace the temporary fictional SVG characters; they are labeled as AI-generated artwork rather than real event photographs.
+
+| Asset | Subject | Placement |
+|---|---|---|
+| photo1.jpg | Sneha portrait | Bride card and album |
+| photo2.jpg | Sanghpal portrait | Groom card and album |
+| photo3.jpg | Couple garden portrait | Album and OG artwork source |
+| photo4.jpg | Full-length couple garden artwork | Album |
+| photo5.jpg | Couple portrait | Album and footer |
+
+Album order: photo3.jpg, photo4.jpg, photo5.jpg, photo1.jpg, photo2.jpg. The garden settings are artistic backgrounds, not confirmed venues or actual-event photographs.
 
 ## Confirmed replies
 
@@ -66,5 +76,5 @@ Demo cleanup: Yes, keep only confirmed details
 - Maps search URLs are derived from the exact provided address strings. They are not user-supplied place-pin links and have not been independently verified.
 - Initials s&s and fixed offset +05:30 are retained from the existing details; no initials were supplied in the screenshot.
 - Unconfirmed demo Mehndi, bios, dress codes, blessing, family lines and personal quotes were removed with user approval.
-- No real couple photos have been supplied. Previously approved original illustrations remain temporarily.
+- Five real source photographs are archived unchanged; the user requested generated portraits and couple artwork. No skin-tone filter or face reshaping is applied after generation.
 - Timed calendar events use the existing hidden start-plus-three-hours constant. The date-only Wedding entry uses the standard exclusive following-day end date.

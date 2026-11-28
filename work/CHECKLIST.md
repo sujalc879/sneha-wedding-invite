@@ -27,10 +27,10 @@ Source: DETAILS.md, supplied screenshot and user replies on 28 November 2026. Un
 | Families line | EMPTY | — omitted — | YES |  |
 | RSVP number | EMPTY | — omitted — | YES | Optional, blank: no WhatsApp button or invented contact. |
 | Site URL | EMPTY | — omitted — | YES | Unknown: og:url and og:image omitted. |
-| Bride outfit | EMPTY | — omitted — | YES | Fictional SVG portrait; real likeness awaits supplied photos. |
-| Groom outfit | EMPTY | — omitted — | YES | Fictional SVG portrait; real likeness awaits supplied photos. |
+| Bride outfit | EMPTY | — omitted — | YES | AI portrait artwork follows supplied photos; no extra outfit details invented in the invitation. |
+| Groom outfit | EMPTY | — omitted — | YES | AI portrait artwork follows supplied photos; no extra outfit details invented in the invitation. |
 | Demo label | Invitation preview | Invitation preview | YES |  |
-| Demo notice | Illustrations shown in place of photos. | Illustrations shown in place of photos. | YES |  |
+| Demo notice | AI-generated artwork based on supplied photos. | AI-generated artwork based on supplied photos. | YES |  |
 | Countdown timestamp | 1 January 2027; time pending; +05:30 | 2027-01-01T00:00:00+05:30 | YES | CONFIG.countdownTimestamp is the single editable target; midnight is not a ceremony time. |
 | RSVP wa.me href | EMPTY | — omitted — | YES | No personal telephone number fabricated. |
 | Main computed weekday | Friday | Friday | YES | Computed with Python; never rewritten. |
@@ -63,5 +63,5 @@ Source: DETAILS.md, supplied screenshot and user replies on 28 November 2026. Un
 | Event order | Haldi; Sangeet; Wedding | Haldi; Sangeet; Wedding | YES | Source order retained although Sangeet starts earlier than Haldi. |
 | Haldi year | 31st Dec | 2026 internally; display unchanged | DERIVED | Year derived from the confirmed wedding and Sangeet dates. |
 | Maps URLs | Supplied addresses | Address-search links | DERIVED | Not supplied place-pin links; verify the selected places. |
-| Real photos | None supplied | Three original inline SVG scenes | APPROVED | Temporary illustrations previously approved. Photo EXIF, likeness and crop checks are deferred. |
-| OG photograph | None supplied | Omitted | APPROVED | No real photo or published URL yet. |
+| Couple artwork | Five source photographs supplied; AI generation requested | Five AI-generated portrait/couple artworks | APPROVED | Originals archived unchanged; generated images metadata stripped. Likeness needs couple review. |
+| OG artwork | Site URL unknown | og.jpg prepared from generated couple artwork; tags omitted | DERIVED | Both faces kept intact; no OG URL is invented before publication. |

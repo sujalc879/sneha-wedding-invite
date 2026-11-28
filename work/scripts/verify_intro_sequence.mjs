@@ -10,8 +10,8 @@ const pass=name=>{result.checks.push({name,status:'PASS'});console.log('PASS:',n
 const source=await fs.readFile(path.join(root,'public/index.html'),'utf8');
 const baseline=execFileSync('git',['show','a698e46:public/index.html'],{cwd:root,encoding:'utf8'});
 function config(html){return JSON.parse(vm.runInNewContext('const CONFIG='+html.match(/const CONFIG\s*=\s*([\s\S]*?);\s*const \$/)[1]+';JSON.stringify(CONFIG)'));}
-const before=config(baseline),after=config(source);assert.deepEqual(after.intro,before.intro);assert.deepEqual(after.gallery,before.gallery);for(const key of ['bride','groom','date','venue','address','maps'])assert.equal(after[key],before[key]);
-pass('Envelope configuration, couple identities, venue and gallery are preserved');
+const before=config(baseline),after=config(source);assert.deepEqual(after.intro,before.intro);for(const key of ['bride','groom','date','venue','address','maps'])assert.equal(after[key],before[key]);
+pass('Envelope configuration, couple identities and venue are preserved');
 const browser=await chromium.launch({headless:true,args:['--mute-audio'],executablePath:'/Users/sujalsunilchaudhary/Library/Caches/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-mac-arm64/chrome-headless-shell'});
 const url='http://127.0.0.1:8080/';
 function track(p){p.on('pageerror',e=>result.errors.push(e.message));p.on('requestfailed',r=>result.failedRequests.push({url:r.url(),error:r.failure()?.errorText}));}

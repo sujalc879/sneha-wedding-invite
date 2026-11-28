@@ -85,3 +85,12 @@ Sound is optional in the user request. Keep the opening silent under the existin
 - [x] Animate one lantern upward with sine sway, shrink and fade over 4000ms, then show the requested status and enable another release; respect reduced motion.
 - [x] Verify input paths, timing, cancellations, cleanup, repeat release, accessibility and all five required viewports.
 - [x] Update reports and hand off the local files.
+
+## Couple artwork from supplied photos — 28 November 2026
+
+- [x] Save and verify the completed lantern work before continuing; inspect all five supplied photos and archive untouched originals.
+- [x] Research the visual direction and document the portrait/album plan, identity constraints and image prompts.
+- [x] Generate matching bride/groom portraits and three couple artworks from the supplied references; inspect every output for likeness, skin tone, hands and framing.
+- [x] Optimize the selected images as public/photo1.jpg through photo5.jpg; integrate the portraits/album and replace temporary-fictional labels with honest AI-artwork labels.
+- [x] Preserve names, date/pending time, countdown, envelope and hold-lantern behavior; verify images, responsive crops, lightbox and size/privacy constraints.
+- [x] Update reports, save local changes and hand off.

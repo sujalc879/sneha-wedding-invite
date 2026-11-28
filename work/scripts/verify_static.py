@@ -98,7 +98,7 @@ for item,value in main:
     if item=='Maps link':flag='Derived exact-address search URL; verify selected place.'
     if item=='RSVP number':flag='Optional, blank: no WhatsApp button or invented contact.'
     if item=='Site URL':flag='Unknown: og:url and og:image omitted.'
-    if 'outfit' in item:flag='Fictional SVG portrait; real likeness awaits supplied photos.'
+    if 'outfit' in item:flag='AI portrait artwork follows supplied photos; no extra outfit details invented in the invitation.'
     rows.append([item,value or 'EMPTY',display,'YES' if not value or value in html else 'NO',flag])
 rows.append(['Countdown timestamp',data['Main date']+'; '+(data['Main time'] or 'time pending')+'; '+offset,target,'YES','CONFIG.countdownTimestamp is the single editable target; midnight is not a ceremony time.'])
 rows.append(['RSVP wa.me href','EMPTY','— omitted —','YES','No personal telephone number fabricated.'])
@@ -130,14 +130,14 @@ rows.extend([
  ['Event order','Haldi; Sangeet; Wedding','Haldi; Sangeet; Wedding','YES','Source order retained although Sangeet starts earlier than Haldi.'],
  ['Haldi year','31st Dec','2026 internally; display unchanged','DERIVED','Year derived from the confirmed wedding and Sangeet dates.'],
  ['Maps URLs','Supplied addresses','Address-search links','DERIVED','Not supplied place-pin links; verify the selected places.'],
- ['Real photos','None supplied','Three original inline SVG scenes','APPROVED','Temporary illustrations previously approved. Photo EXIF, likeness and crop checks are deferred.'],
- ['OG photograph','None supplied','Omitted','APPROVED','No real photo or published URL yet.'],
+ ['Couple artwork','Five source photographs supplied; AI generation requested','Five AI-generated portrait/couple artworks','APPROVED','Originals archived unchanged; generated images metadata stripped. Likeness needs couple review.'],
+ ['OG artwork','Site URL unknown','og.jpg prepared from generated couple artwork; tags omitted','DERIVED','Both faces kept intact; no OG URL is invented before publication.'],
 ])
 def escape(value):return str(value).replace('|','\\|').replace('\n',' ')
 report='# Data checklist\n\nSource: DETAILS.md, supplied screenshot and user replies on 28 November 2026. Unconfirmed demo details were removed with approval.\n\n| Item | As typed in DETAILS.md | As used in index.html | Match | Flag |\n|---|---|---|---|---|\n'
 report+='\n'.join('| '+' | '.join(escape(value) for value in row)+' |' for row in rows)+'\n'
 (ROOT/'work/CHECKLIST.md').write_text(report)
 check('All populated source data cells also appear verbatim in CHECKLIST.md',all(value in report for value in values))
-result={'status':'PASS' if all(item['status']=='PASS' for item in checks) else 'FAIL','checks':checks,'totalPublicBytes':total,'timestamp':target,'computedWeekdays':computed_weekdays,'deferred':['Real photo dimensions/EXIF and face crops await supplied photos.','Maps search links are derived from exact addresses, not supplied place-pin URLs.']}
+result={'status':'PASS' if all(item['status']=='PASS' for item in checks) else 'FAIL','checks':checks,'totalPublicBytes':total,'timestamp':target,'computedWeekdays':computed_weekdays,'deferred':['Generated portrait likeness requires the couple’s review; originals are not deployed.','Maps search links are derived from exact addresses, not supplied place-pin URLs.']}
 (ROOT/'work/STATIC_RESULTS.json').write_text(json.dumps(result,indent=2))
 if result['status']!='PASS':raise SystemExit(1)

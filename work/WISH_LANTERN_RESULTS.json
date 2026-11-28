@@ -2,7 +2,7 @@
   "status": "PASS",
   "checks": [
     {
-      "name": "All wedding data, countdown target, envelope settings, calendar and gallery configuration unchanged",
+      "name": "Wedding data, countdown target, envelope settings and calendar unchanged; artwork configuration is independently verified",
       "status": "PASS"
     },
     {

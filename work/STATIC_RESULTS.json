@@ -64,7 +64,7 @@
     {
       "name": "Size budgets: HTML under 250KB and public under 2.5MB",
       "status": "PASS",
-      "detail": "124100 bytes total"
+      "detail": "1192887 bytes total"
     },
     {
       "name": "All literal hex colours use the sampled palette",
@@ -122,7 +122,7 @@
       "detail": ""
     }
   ],
-  "totalPublicBytes": 124100,
+  "totalPublicBytes": 1192887,
   "timestamp": "2027-01-01T00:00:00+05:30",
   "computedWeekdays": [
     "Thursday",
@@ -130,7 +130,7 @@
     "Friday"
   ],
   "deferred": [
-    "Real photo dimensions/EXIF and face crops await supplied photos.",
+    "Generated portrait likeness requires the couple\u2019s review; originals are not deployed.",
     "Maps search links are derived from exact addresses, not supplied place-pin URLs."
   ]
 }

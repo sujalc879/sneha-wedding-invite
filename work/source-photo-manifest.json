@@ -1,0 +1,27 @@
+[
+  {
+    "input": "WhatsApp Image 2026-11-25 at 22.04.53.jpeg",
+    "archived": "originals/source1.jpeg",
+    "sha256": "b8fcaa8b07cf51614e850e6e699ec8429320adf6a03405e1de4beaa56839064a"
+  },
+  {
+    "input": "WhatsApp Image 2026-11-25 at 21.56.52 (2).jpeg",
+    "archived": "originals/source2.jpeg",
+    "sha256": "0e8b87571f740fff3371a68eb1329abd31ae202340c551927b9910985cc748fd"
+  },
+  {
+    "input": "WhatsApp Image 2026-11-25 at 21.56.52 (1).jpeg",
+    "archived": "originals/source3.jpeg",
+    "sha256": "bddec2f71cf1dec5b47c30e0b1ee8ea0a9a68cd97709dea495e5f0f2d6b2c4c8"
+  },
+  {
+    "input": "WhatsApp Image 2026-11-25 at 21.56.52.jpeg",
+    "archived": "originals/source4.jpeg",
+    "sha256": "a32f1225096fc116c9c4e33dd56ac3fea3e34e83221e0337d084716ff35d4c08"
+  },
+  {
+    "input": "WhatsApp Image 2026-11-25 at 21.56.51.jpeg",
+    "archived": "originals/source5.jpeg",
+    "sha256": "9c9dfbfd7020d5e88d8073cff1d3342ebff725551a88ae774b529a6d9658105a"
+  }
+]
