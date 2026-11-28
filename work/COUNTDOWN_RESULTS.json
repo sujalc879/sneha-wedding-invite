@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Single editable countdown timestamp; superseded wedding time and Just Married removed",
+      "status": "PASS"
+    },
+    {
+      "name": "Midnight IST target is identical in New York/Kolkata; ticks and pauses/resyncs when hidden",
+      "status": "PASS"
+    },
+    {
+      "name": "360x800: only changed digits flip, minute borrow correct, overlays clean up, no overflow or undersized text/controls",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: only changed digits flip, minute borrow correct, overlays clean up, no overflow or undersized text/controls",
+      "status": "PASS"
+    },
+    {
+      "name": "430x932: only changed digits flip, minute borrow correct, overlays clean up, no overflow or undersized text/controls",
+      "status": "PASS"
+    },
+    {
+      "name": "768x1024: only changed digits flip, minute borrow correct, overlays clean up, no overflow or undersized text/controls",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: only changed digits flip, minute borrow correct, overlays clean up, no overflow or undersized text/controls",
+      "status": "PASS"
+    },
+    {
+      "name": "At exact midnight: replaces timer once, polite status, bounded gold burst, cleanup after 1600ms, no replay",
+      "status": "PASS"
+    },
+    {
+      "name": "Calendar keeps all three functions: confirmed timed events and date-only tentative Wedding; no invented midnight ceremony, CRLF/75-octet folding valid",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced motion updates immediately, shows final message and skips flips/confetti",
+      "status": "PASS"
+    },
+    {
+      "name": "Switching to reduced motion mid-flip clears all animated overlays",
+      "status": "PASS"
+    },
+    {
+      "name": "Late arrival shows final message immediately and defers its one burst until the opened countdown is visible",
+      "status": "PASS"
+    },
+    {
+      "name": "Editing only CONFIG.countdownTimestamp updates the target and accessible time description",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser errors or failed non-font requests",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "screens": [
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/countdown-flip-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/countdown-flip-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/countdown-today-390.jpg"
+  ]
+}

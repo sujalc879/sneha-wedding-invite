@@ -83,9 +83,9 @@ def parse_date(value,year):
 
 offset=data['Time zone offset'];sign=1 if offset[0]=='+' else -1
 fixed_zone=timezone(sign*timedelta(hours=int(offset[1:3]),minutes=int(offset[4:6])))
-main_date=parse_date(data['Main date'],2027);hour,minute=parse_time(data['Main time'])
+main_date=parse_date(data['Main date'],2027);hour,minute=parse_time(data['Main time']) if data['Main time'] else (0,0)
 target=main_date.replace(hour=hour,minute=minute,tzinfo=fixed_zone).isoformat(timespec='seconds')
-check('Main timestamp independently derived from exact displayed date/time',config['countdownTimestamp']==target,target)
+check('Countdown independently derived from the wedding date; pending time uses midnight IST',config['countdownTimestamp']==target,target)
 mapping={'Bride':'bride','Groom':'groom','Name order':'nameOrder','Initials':'initials','Main date':'date','Main time':'time','Venue':'venue','Address':'address','Dress code':'dressCode','Maps link':'maps'}
 check('CONFIG matches exact source fields',all(config[key]==data[item] for item,key in mapping.items()))
 check('Exactly the source functions, in source order',len(config['functions'])==len(functions) and all([event.get(key,'') for key in ['name','date','day','time','venue','dressCode','maps']]==row for event,row in zip(config['functions'],functions)))
@@ -94,12 +94,13 @@ for item,value in main:
     display=value or '— omitted —'
     flag='Copied exactly from screenshot or confirmed user reply.' if item in ['Bride','Groom','Main date','Main time','Venue','Address'] else ''
     if item=='Initials':flag='Retained existing derived initials; not supplied in screenshot.'
+    if item=='Main time' and not value:display='To be confirmed';flag='Latest user correction: ceremony time pending; countdown midnight is a temporary target only.'
     if item=='Maps link':flag='Derived exact-address search URL; verify selected place.'
     if item=='RSVP number':flag='Optional, blank: no WhatsApp button or invented contact.'
     if item=='Site URL':flag='Unknown: og:url and og:image omitted.'
     if 'outfit' in item:flag='Fictional SVG portrait; real likeness awaits supplied photos.'
     rows.append([item,value or 'EMPTY',display,'YES' if not value or value in html else 'NO',flag])
-rows.append(['Countdown timestamp',data['Main date']+'; '+data['Main time']+'; '+offset,target,'YES','Technical value only; display remains exact.'])
+rows.append(['Countdown timestamp',data['Main date']+'; '+(data['Main time'] or 'time pending')+'; '+offset,target,'YES','CONFIG.countdownTimestamp is the single editable target; midnight is not a ceremony time.'])
 rows.append(['RSVP wa.me href','EMPTY','— omitted —','YES','No personal telephone number fabricated.'])
 main_weekday=datetime.strptime(data['Main date'],'%d %B %Y').strftime('%A');check('Main weekday matches the stated day',main_weekday==data['Main day'],main_weekday)
 rows.append(['Main computed weekday',data['Main day'],main_weekday,'YES' if main_weekday==data['Main day'] else 'FLAG','Computed with Python; never rewritten.'])
@@ -109,16 +110,23 @@ for index,event in enumerate(functions,1):
     for label,typed,used in [('Name',name,name),('Date',date,date),('Day',day,day),('Time',time,time),('Venue',venue,venue or data['Venue']),('Dress code',dress,dress or data['Dress code']),('Maps link',maps,maps or (data['Maps link'] if not venue else ''))]:
         flag='Inherited main value.' if not typed and used else ''
         if label=='Maps link' and venue and not maps:flag='Own venue has no directions link.'
+        if label=='Time' and not time:used='Time to be confirmed';flag='Pending by explicit latest correction; date-only tentative calendar entry.'
         rows.append([f'Function {index} {label}',typed or 'EMPTY',used or '— omitted —','YES',flag])
-    internal=datetime.fromisoformat(config['functions'][index-1]['iso']);expected_date=parse_date(date,internal.year);hour,minute=parse_time(time)
-    expected=expected_date.replace(hour=hour,minute=minute,tzinfo=fixed_zone)
-    check(f'{name} internal date/time matches exact displayed values',internal==expected)
+    configured=config['functions'][index-1]
+    if time:
+        internal=datetime.fromisoformat(configured['iso']);expected_date=parse_date(date,internal.year);hour,minute=parse_time(time)
+        expected=expected_date.replace(hour=hour,minute=minute,tzinfo=fixed_zone)
+        check(f'{name} internal date/time matches exact displayed values',internal==expected)
+    else:
+        expected=parse_date(date,main_date.year)
+        check(f'{name} pending time uses the exact date only, with no invented start',not configured['iso'] and configured['calendarDate']==expected.strftime('%Y-%m-%d'))
     weekday=expected.strftime('%A');computed_weekdays.append(weekday)
     if day:check(f'{name} computed weekday matches {day}',weekday==day,weekday)
     rows.append([f'Function {index} computed weekday',day or 'Not supplied',weekday,'COMPUTED','Unprovided weekdays are not added to the page.'])
     if name=='Wedding':check('Wedding function agrees with main date and time',date==data['Main date'] and time==data['Main time'])
 rows.extend([
- ['Calendar end-time rule','Start only supplied','Start + 3 hours','DERIVED','Hidden constant CONFIG.calendarDurationHours = 3; end times never displayed.'],
+ ['Calendar end-time rule','Timed events: start only supplied','Start + 3 hours','DERIVED','Hidden constant CONFIG.calendarDurationHours = 3; end times never displayed.'],
+ ['Wedding calendar','1 January 2027; time pending','Date-only tentative event; exclusive end 2027-01-02','DERIVED','No midnight ceremony or three-hour wedding duration inferred.'],
  ['Event order','Haldi; Sangeet; Wedding','Haldi; Sangeet; Wedding','YES','Source order retained although Sangeet starts earlier than Haldi.'],
  ['Haldi year','31st Dec','2026 internally; display unchanged','DERIVED','Year derived from the confirmed wedding and Sangeet dates.'],
  ['Maps URLs','Supplied addresses','Address-search links','DERIVED','Not supplied place-pin links; verify the selected places.'],

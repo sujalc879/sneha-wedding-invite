@@ -13,7 +13,7 @@ Source: DETAILS.md, supplied screenshot and user replies on 28 November 2026. Un
 | Hero introduction | EMPTY | — omitted — | YES |  |
 | Main date | 1 January 2027 | 1 January 2027 | YES | Copied exactly from screenshot or confirmed user reply. |
 | Main day | Friday | Friday | YES |  |
-| Main time | 1:35 pm | 1:35 pm | YES | Copied exactly from screenshot or confirmed user reply. |
+| Main time | EMPTY | To be confirmed | YES | Latest user correction: ceremony time pending; countdown midnight is a temporary target only. |
 | Time zone offset | +05:30 | +05:30 | YES |  |
 | Venue | Tirupati mangal karyalay | Tirupati mangal karyalay | YES | Copied exactly from screenshot or confirmed user reply. |
 | Address | Tirupati mangal karyalay, itke corner,Tharmal rode , Parli vaijnath,Beed 431515 | Tirupati mangal karyalay, itke corner,Tharmal rode , Parli vaijnath,Beed 431515 | YES | Copied exactly from screenshot or confirmed user reply. |
@@ -31,7 +31,7 @@ Source: DETAILS.md, supplied screenshot and user replies on 28 November 2026. Un
 | Groom outfit | EMPTY | — omitted — | YES | Fictional SVG portrait; real likeness awaits supplied photos. |
 | Demo label | Invitation preview | Invitation preview | YES |  |
 | Demo notice | Illustrations shown in place of photos. | Illustrations shown in place of photos. | YES |  |
-| Countdown timestamp | 1 January 2027; 1:35 pm; +05:30 | 2027-01-01T13:35:00+05:30 | YES | Technical value only; display remains exact. |
+| Countdown timestamp | 1 January 2027; time pending; +05:30 | 2027-01-01T00:00:00+05:30 | YES | CONFIG.countdownTimestamp is the single editable target; midnight is not a ceremony time. |
 | RSVP wa.me href | EMPTY | — omitted — | YES | No personal telephone number fabricated. |
 | Main computed weekday | Friday | Friday | YES | Computed with Python; never rewritten. |
 | Function 1 Name | Haldi | Haldi | YES |  |
@@ -53,12 +53,13 @@ Source: DETAILS.md, supplied screenshot and user replies on 28 November 2026. Un
 | Function 3 Name | Wedding | Wedding | YES |  |
 | Function 3 Date | 1 January 2027 | 1 January 2027 | YES |  |
 | Function 3 Day | Friday | Friday | YES |  |
-| Function 3 Time | 1:35 pm | 1:35 pm | YES |  |
+| Function 3 Time | EMPTY | Time to be confirmed | YES | Pending by explicit latest correction; date-only tentative calendar entry. |
 | Function 3 Venue | EMPTY | Tirupati mangal karyalay | YES | Inherited main value. |
 | Function 3 Dress code | EMPTY | — omitted — | YES |  |
 | Function 3 Maps link | EMPTY | https://www.google.com/maps/search/?api=1&query=Tirupati%20mangal%20karyalay%2C%20itke%20corner%2CTharmal%20rode%20%2C%20Parli%20vaijnath%2CBeed%20431515 | YES | Inherited main value. |
 | Function 3 computed weekday | Friday | Friday | COMPUTED | Unprovided weekdays are not added to the page. |
-| Calendar end-time rule | Start only supplied | Start + 3 hours | DERIVED | Hidden constant CONFIG.calendarDurationHours = 3; end times never displayed. |
+| Calendar end-time rule | Timed events: start only supplied | Start + 3 hours | DERIVED | Hidden constant CONFIG.calendarDurationHours = 3; end times never displayed. |
+| Wedding calendar | 1 January 2027; time pending | Date-only tentative event; exclusive end 2027-01-02 | DERIVED | No midnight ceremony or three-hour wedding duration inferred. |
 | Event order | Haldi; Sangeet; Wedding | Haldi; Sangeet; Wedding | YES | Source order retained although Sangeet starts earlier than Haldi. |
 | Haldi year | 31st Dec | 2026 internally; display unchanged | DERIVED | Year derived from the confirmed wedding and Sangeet dates. |
 | Maps URLs | Supplied addresses | Address-search links | DERIVED | Not supplied place-pin links; verify the selected places. |

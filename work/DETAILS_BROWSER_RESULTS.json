@@ -30,7 +30,7 @@
       "status": "PASS"
     },
     {
-      "name": "Screenshot spellings, Haldi 31st Dec / 8.00pm., Sangeet 6.00 pm and wedding 1:35 pm display exactly in source order",
+      "name": "Screenshot spellings, Haldi 31st Dec / 8.00pm., Sangeet 6.00 pm and pending wedding time display correctly in source order",
       "status": "PASS"
     },
     {
@@ -42,7 +42,7 @@
       "status": "PASS"
     },
     {
-      "name": "Downloaded ICS has exactly three events, correct dates/UTC times/display names/locations, three-hour ends and standards-compliant folding",
+      "name": "Downloaded ICS has exactly three events, correct dates/UTC times/display names/locations, confirmed timed events, tentative date-only Wedding and standards-compliant folding",
       "status": "PASS"
     },
     {
@@ -54,7 +54,7 @@
       "status": "PASS"
     },
     {
-      "name": "New countdown target is correct in both time zones, ticks, pauses/resyncs, supports reduced motion and ends with Just Married",
+      "name": "New countdown target is correct in both time zones, ticks, pauses/resyncs, supports reduced motion and ends with Today’s the day",
       "status": "PASS"
     },
     {
@@ -135,8 +135,8 @@
         "overflow": [],
         "overlap": false,
         "plane": {
-          "left": 1.4414767026901245,
-          "right": 46.558568835258484,
+          "left": 0.24717411398887634,
+          "right": 47.752869457006454,
           "width": 56
         },
         "pointerEvents": [
@@ -176,8 +176,8 @@
         "overflow": [],
         "overlap": false,
         "plane": {
-          "left": 1.0967401266098022,
-          "right": 46.90330445766449,
+          "left": 0.8892272114753723,
+          "right": 47.110815346241,
           "width": 56
         },
         "pointerEvents": [
@@ -217,8 +217,8 @@
         "overflow": [],
         "overlap": false,
         "plane": {
-          "left": 42.74462127685547,
-          "right": 95.49542999267578,
+          "left": 40.57649230957031,
+          "right": 97.66355895996094,
           "width": 68
         },
         "pointerEvents": [
@@ -258,8 +258,8 @@
         "overflow": [],
         "overlap": false,
         "plane": {
-          "left": 103.15931701660156,
-          "right": 156.04075622558594,
+          "left": 95.5339126586914,
+          "right": 163.66615295410156,
           "width": 68
         },
         "pointerEvents": [
@@ -279,13 +279,11 @@
     "events": 3,
     "starts": [
       "20261231T143000Z",
-      "20261231T123000Z",
-      "20270101T080500Z"
+      "20261231T123000Z"
     ],
     "ends": [
       "20261231T173000Z",
-      "20261231T153000Z",
-      "20270101T110500Z"
+      "20261231T153000Z"
     ],
     "folded75Octets": true,
     "crlf": true

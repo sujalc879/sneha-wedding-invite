@@ -68,3 +68,11 @@ Sound is optional in the user request. Keep the opening silent under the existin
 - [x] Implement a static reduced-motion opening with a 300ms activation fade and preserve Close/Escape/focus/scroll handling.
 - [x] Verify sequence timing, fragments, sound/vibration fallbacks, mute persistence, keyboard/touch and all required viewports; run static checks.
 - [x] Update reports and hand off.
+
+## Midnight countdown and flip cards — 28 November 2026
+
+- [x] Read the current details, plan, style and data/motion rules; apply the explicit correction that the wedding time is pending.
+- [x] Use one fixed-offset countdown target at the start of 1 January 2027 in IST; remove the superseded wedding time from display and calendar.
+- [x] Add per-digit flip cards and a one-time gold confetti finish with “Today's the day”; respect reduced motion and tab visibility.
+- [x] Verify midnight/zero rollover, time zones, flips, confetti cleanup, calendar and five viewport sizes.
+- [x] Update checklist, reports and local handoff.

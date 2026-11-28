@@ -64,7 +64,7 @@
     {
       "name": "Size budgets: HTML under 250KB and public under 2.5MB",
       "status": "PASS",
-      "detail": "108673 bytes total"
+      "detail": "116193 bytes total"
     },
     {
       "name": "All literal hex colours use the sampled palette",
@@ -72,9 +72,9 @@
       "detail": "set()"
     },
     {
-      "name": "Main timestamp independently derived from exact displayed date/time",
+      "name": "Countdown independently derived from the wedding date; pending time uses midnight IST",
       "status": "PASS",
-      "detail": "2027-01-01T13:35:00+05:30"
+      "detail": "2027-01-01T00:00:00+05:30"
     },
     {
       "name": "CONFIG matches exact source fields",
@@ -102,7 +102,7 @@
       "detail": ""
     },
     {
-      "name": "Wedding internal date/time matches exact displayed values",
+      "name": "Wedding pending time uses the exact date only, with no invented start",
       "status": "PASS",
       "detail": ""
     },
@@ -122,8 +122,8 @@
       "detail": ""
     }
   ],
-  "totalPublicBytes": 108673,
-  "timestamp": "2027-01-01T13:35:00+05:30",
+  "totalPublicBytes": 116193,
+  "timestamp": "2027-01-01T00:00:00+05:30",
   "computedWeekdays": [
     "Thursday",
     "Thursday",
