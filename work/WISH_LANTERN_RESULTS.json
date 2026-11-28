@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "All wedding data, countdown target, envelope settings, calendar and gallery configuration unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "360x800: quick click cancels, half hold fills/dims, fresh 1200ms hold launches one swaying/shrinking/fading lantern, resets at 4000ms; accessible size/layout and no leaks",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: quick click cancels, half hold fills/dims, fresh 1200ms hold launches one swaying/shrinking/fading lantern, resets at 4000ms; accessible size/layout and no leaks",
+      "status": "PASS"
+    },
+    {
+      "name": "430x932: quick click cancels, half hold fills/dims, fresh 1200ms hold launches one swaying/shrinking/fading lantern, resets at 4000ms; accessible size/layout and no leaks",
+      "status": "PASS"
+    },
+    {
+      "name": "768x1024: quick click cancels, half hold fills/dims, fresh 1200ms hold launches one swaying/shrinking/fading lantern, resets at 4000ms; accessible size/layout and no leaks",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: quick click cancels, half hold fills/dims, fresh 1200ms hold launches one swaying/shrinking/fading lantern, resets at 4000ms; accessible size/layout and no leaks",
+      "status": "PASS"
+    },
+    {
+      "name": "Holding Space supports early cancellation/release again, prevents scroll and repeated key launches even after a flight completes",
+      "status": "PASS"
+    },
+    {
+      "name": "Real touch input fills, cancels early, launches at full hold and handles touch cancellation",
+      "status": "PASS"
+    },
+    {
+      "name": "Dragging away, Escape, blur/lost capture and scrolling cancel incomplete holds",
+      "status": "PASS"
+    },
+    {
+      "name": "Hidden tab cancels unfinished holds and cleans up an in-flight lantern without leaving a blocked control",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced motion retains the 1200ms hold with opacity-only glow and instant completion, with no flight or running animations",
+      "status": "PASS"
+    },
+    {
+      "name": "Enabling reduced motion during flight finishes and removes it immediately",
+      "status": "PASS"
+    },
+    {
+      "name": "No JavaScript errors or failed non-font requests",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "screens": [
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/lantern-holding-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/lantern-flight-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/lantern-holding-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/lantern-flight-1440.jpg"
+  ]
+}

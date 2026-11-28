@@ -20,7 +20,7 @@
 | Vertical invitation hierarchy | Vertical numbered celebration timeline | 6.6; four separate functions in DETAILS order |
 | Domed pavilion, cream and gold architectural framing | Venue and abstract map | 6.5; date/time/venue/dress cards, ICS, Maps |
 | Garden vignettes and pale arch frame | Three illustrated gallery panels | 6.7; approved temporary illustration substitution; full lightbox |
-| Decorative lower garden edge | Closing illustration and footer | 6.8; same SVG heads, names, details, three lanterns |
+| Decorative lower garden edge | Closing illustration and footer | 6.8; same SVG heads, names, details, one press-and-hold lantern per the latest user override |
 | Gold ornament | Dotted S-curve and translucent plane | 6.9; hero edge kept clear, LUT and clipping |
 | Pink blooms, quiet gilded pattern | Rose petals, four-point glitter, candle canvas | 6.10–6.12; no pointer capture |
 | Static reference has no recorded motion | Soft staggered entrances | 6.13–6.14; IntersectionObserver and full reduced-motion support |
@@ -76,3 +76,12 @@ Sound is optional in the user request. Keep the opening silent under the existin
 - [x] Add per-digit flip cards and a one-time gold confetti finish with “Today's the day”; respect reduced motion and tab visibility.
 - [x] Verify midnight/zero rollover, time zones, flips, confetti cleanup, calendar and five viewport sizes.
 - [x] Update checklist, reports and local handoff.
+
+## Press-and-hold wish lantern — 28 November 2026
+
+- [x] Read the current data, style, plan and project rules; treat the requested single lantern / four-second flight as the replacement for the previous three-lantern click effect.
+- [x] Add a visible lantern whose inner glow fills during a 1200ms hold and dims after early release.
+- [x] Support captured mouse/touch pointers and holding Space; cancel interrupted holds and prevent repeat launches.
+- [x] Animate one lantern upward with sine sway, shrink and fade over 4000ms, then show the requested status and enable another release; respect reduced motion.
+- [x] Verify input paths, timing, cancellations, cleanup, repeat release, accessibility and all five required viewports.
+- [x] Update reports and hand off the local files.
