@@ -64,7 +64,7 @@
     {
       "name": "Size budgets: HTML under 250KB and public under 2.5MB",
       "status": "PASS",
-      "detail": "1192887 bytes total"
+      "detail": "1000886 bytes total"
     },
     {
       "name": "All literal hex colours use the sampled palette",
@@ -72,9 +72,9 @@
       "detail": "set()"
     },
     {
-      "name": "Countdown independently derived from the wedding date; pending time uses midnight IST",
+      "name": "Countdown independently derived from the confirmed wedding date/time and fixed IST offset",
       "status": "PASS",
-      "detail": "2027-01-01T00:00:00+05:30"
+      "detail": "2027-01-01T13:35:00+05:30"
     },
     {
       "name": "CONFIG matches exact source fields",
@@ -92,17 +92,17 @@
       "detail": "Friday"
     },
     {
-      "name": "Haldi internal date/time matches exact displayed values",
-      "status": "PASS",
-      "detail": ""
-    },
-    {
       "name": "Sangeet internal date/time matches exact displayed values",
       "status": "PASS",
       "detail": ""
     },
     {
-      "name": "Wedding pending time uses the exact date only, with no invented start",
+      "name": "Haldi internal date/time matches exact displayed values",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Wedding internal date/time matches exact displayed values",
       "status": "PASS",
       "detail": ""
     },
@@ -122,8 +122,8 @@
       "detail": ""
     }
   ],
-  "totalPublicBytes": 1192887,
-  "timestamp": "2027-01-01T00:00:00+05:30",
+  "totalPublicBytes": 1000886,
+  "timestamp": "2027-01-01T13:35:00+05:30",
   "computedWeekdays": [
     "Thursday",
     "Thursday",

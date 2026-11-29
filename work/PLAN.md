@@ -94,3 +94,14 @@ Sound is optional in the user request. Keep the opening silent under the existin
 - [x] Optimize the selected images as public/photo1.jpg through photo5.jpg; integrate the portraits/album and replace temporary-fictional labels with honest AI-artwork labels.
 - [x] Preserve names, date/pending time, countdown, envelope and hold-lantern behavior; verify images, responsive crops, lightbox and size/privacy constraints.
 - [x] Update reports, save local changes and hand off.
+
+## Vercel production preparation — 29 November 2026
+
+- [x] Read the current source, confirmed details, plan and project rules; verify Vercel static hosting and browser audio requirements from official documentation.
+- [x] Remove visible preview/AI captions, add the supplied blessing, confirm 1:35 pm wedding time, and reorder functions to Sangeet, Haldi, Wedding.
+- [x] Align every navbar link with its section heading; keep all section links usable on phones.
+- [x] Enable chime for first-time visitors while respecting saved mute choices and the browser gesture requirement.
+- [x] Optimize JPEG transfer sizes and mobile motion work; preserve artwork framing and all invitation interactions.
+- [x] Add Vercel static-output configuration, an upload allowlist and concise deployment instructions.
+- [x] Verify source data, calendar/countdown, navigation, sound, mobile layout/loading, throttled scrolling, reduced motion and lantern/gallery interactions.
+- [x] Update reports, save local changes and deliver the production files.

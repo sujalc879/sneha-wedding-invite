@@ -15,9 +15,9 @@
         0.58
       ]
     ],
-    "bytes": 186237,
-    "quality": 82,
-    "sha256": "0315865cde37f207f88976f48599e2b3291ab01f7c8c31c6ba63097f231a677f"
+    "bytes": 152023,
+    "quality": 76,
+    "sha256": "c4a033581bb295166cb9ea4e255ededd92c62351abcd0e550397551d6465f230"
   },
   {
     "kind": "photo",
@@ -35,9 +35,9 @@
         0.58
       ]
     ],
-    "bytes": 131058,
-    "quality": 82,
-    "sha256": "9e1e531622faa6e67e48a6556052a222141140cb97530ad62804b4ed494a9080"
+    "bytes": 103420,
+    "quality": 76,
+    "sha256": "c9e8ec0d07c2fc580f8bad50e9898ae82df1b0414994356b3468e7ee297f0b70"
   },
   {
     "kind": "photo",
@@ -61,9 +61,9 @@
         0.44
       ]
     ],
-    "bytes": 195838,
-    "quality": 82,
-    "sha256": "2b68ab75b7b49f8cd320815c2c1e6e785b9c38b0fddc3c6e8e429c1ce0022f4f"
+    "bytes": 162115,
+    "quality": 76,
+    "sha256": "4347bd7dbfd77f1b2cac9367d34782cebfefb1ea9bdb9e69bfba4f5be54fa075"
   },
   {
     "kind": "photo",
@@ -87,9 +87,9 @@
         0.23
       ]
     ],
-    "bytes": 231272,
-    "quality": 82,
-    "sha256": "98d1081120de50332421d672920fa89b6522bdf9d1d89692c0fe93fbfd768825"
+    "bytes": 193025,
+    "quality": 76,
+    "sha256": "51f6d5c221518c0dd41447fde76707492cc8b5caa904ecae02ba621c5c31f2a9"
   },
   {
     "kind": "photo",
@@ -113,8 +113,8 @@
         0.45
       ]
     ],
-    "bytes": 176587,
-    "quality": 82,
-    "sha256": "30a6374a6c64a6221b6ee5337ace8df4b7092ff28b44a8ab1eca51bc4bccd71f"
+    "bytes": 143692,
+    "quality": 76,
+    "sha256": "fd5a2d31cf5b710f23b65e5eb9149371f4b4516912b166a5d514611b0128df46"
   }
 ]

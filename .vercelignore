@@ -1,0 +1,6 @@
+# Allow only the static deliverable and Vercel's deployment configuration.
+*
+!public/
+!public/**
+!vercel.json
+!.vercelignore

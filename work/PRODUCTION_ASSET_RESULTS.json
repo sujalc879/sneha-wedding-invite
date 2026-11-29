@@ -1,0 +1,67 @@
+{
+  "files": [
+    {
+      "file": "photo1.jpg",
+      "before": 186237,
+      "after": 152023,
+      "saved": 34214,
+      "dimensions": [
+        900,
+        1200
+      ]
+    },
+    {
+      "file": "photo2.jpg",
+      "before": 131058,
+      "after": 103420,
+      "saved": 27638,
+      "dimensions": [
+        900,
+        1200
+      ]
+    },
+    {
+      "file": "photo3.jpg",
+      "before": 195838,
+      "after": 162115,
+      "saved": 33723,
+      "dimensions": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "photo4.jpg",
+      "before": 231272,
+      "after": 193025,
+      "saved": 38247,
+      "dimensions": [
+        900,
+        1200
+      ]
+    },
+    {
+      "file": "photo5.jpg",
+      "before": 176587,
+      "after": 143692,
+      "saved": 32895,
+      "dimensions": [
+        900,
+        1200
+      ]
+    },
+    {
+      "file": "og.jpg",
+      "before": 153761,
+      "after": 127296,
+      "saved": 26465,
+      "dimensions": [
+        1200,
+        630
+      ]
+    }
+  ],
+  "before": 1074753,
+  "after": 881571,
+  "savedPercent": 18.0
+}

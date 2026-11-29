@@ -1,0 +1,415 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Production data: exact blessing, confirmed time/IST countdown and Sangeet/Haldi/Wedding order",
+      "status": "PASS"
+    },
+    {
+      "name": "Vercel field names/types match the official schema; static public output, image cache rules and restrictive CLI upload allowlist configured",
+      "status": "PASS"
+    },
+    {
+      "name": "Progressive full-dimension JPEGs retain no EXIF/ICC and save 18% transfer bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "360x800: all four nav links visible and land at headings, prior date ribbon hidden, production copy/order/time correct, images/44px controls/14px text fit, reduced mobile effect count",
+      "status": "PASS"
+    },
+    {
+      "name": "390x844: all four nav links visible and land at headings, prior date ribbon hidden, production copy/order/time correct, images/44px controls/14px text fit, reduced mobile effect count",
+      "status": "PASS"
+    },
+    {
+      "name": "430x932: all four nav links visible and land at headings, prior date ribbon hidden, production copy/order/time correct, images/44px controls/14px text fit, reduced mobile effect count",
+      "status": "PASS"
+    },
+    {
+      "name": "768x1024: all four nav links visible and land at headings, prior date ribbon hidden, production copy/order/time correct, images/44px controls/14px text fit, reduced mobile effect count",
+      "status": "PASS"
+    },
+    {
+      "name": "1440x900: all four nav links visible and land at headings, prior date ribbon hidden, production copy/order/time correct, images/44px controls/14px text fit, reduced mobile effect count",
+      "status": "PASS"
+    },
+    {
+      "name": "New visitor sound defaults on without autoplay; opening gesture plays chime; saved mute survives reload and suppresses audio",
+      "status": "PASS"
+    },
+    {
+      "name": "Three-event calendar follows production order, confirmed local/UTC starts and hidden three-hour ends, with valid CRLF/folding",
+      "status": "PASS"
+    },
+    {
+      "name": "Five-image gallery still navigates and restores scrolling/focus",
+      "status": "PASS"
+    },
+    {
+      "name": "Lantern early release/full keyboard hold, flight cleanup and hidden-tab particle suspension still work after mobile optimization",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced-motion opening fades, all content is visible, effects stay off and the lantern completes without flight",
+      "status": "PASS"
+    },
+    {
+      "name": "Confirmed 1:35 pm countdown is time-zone independent, ticks correctly and preserves the requested zero-state/reduced-motion behavior",
+      "status": "PASS"
+    },
+    {
+      "name": "Cold mobile/4x-CPU page and full scroll measured without broken images/layout instability; private project paths are not served",
+      "status": "PASS"
+    },
+    {
+      "name": "No JavaScript errors or failed non-font requests",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "sizes": [
+    {
+      "size": {
+        "width": 360,
+        "height": 800
+      },
+      "heroPlane": {
+        "left": 2.000014305114746,
+        "right": 46.00002574920654,
+        "width": 44.0000114440918,
+        "overlap": false
+      },
+      "landings": [
+        {
+          "id": "couple-title",
+          "top": 25
+        },
+        {
+          "id": "celebrations-title",
+          "top": 25.703125
+        },
+        {
+          "id": "venue-title",
+          "top": 25.578125
+        },
+        {
+          "id": "album-title",
+          "top": 25.984375
+        }
+      ],
+      "metrics": {
+        "width": 360,
+        "scrollWidth": 345,
+        "small": [],
+        "tiny": [],
+        "broken": [],
+        "petals": 5,
+        "sparkles": 7,
+        "pointers": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "heroPlane": {
+        "left": 2.000020980834961,
+        "right": 46.00002098083496,
+        "width": 44,
+        "overlap": false
+      },
+      "landings": [
+        {
+          "id": "couple-title",
+          "top": 25
+        },
+        {
+          "id": "celebrations-title",
+          "top": 25.703125
+        },
+        {
+          "id": "venue-title",
+          "top": 25.078125
+        },
+        {
+          "id": "album-title",
+          "top": 24.203125
+        }
+      ],
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 375,
+        "small": [],
+        "tiny": [],
+        "broken": [],
+        "petals": 5,
+        "sparkles": 7,
+        "pointers": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "heroPlane": {
+        "left": 2.000016212463379,
+        "right": 46.00003147125244,
+        "width": 44.00001525878906,
+        "overlap": false
+      },
+      "landings": [
+        {
+          "id": "couple-title",
+          "top": 25
+        },
+        {
+          "id": "celebrations-title",
+          "top": 25.703125
+        },
+        {
+          "id": "venue-title",
+          "top": 25.078125
+        },
+        {
+          "id": "album-title",
+          "top": 25.109375
+        }
+      ],
+      "metrics": {
+        "width": 430,
+        "scrollWidth": 415,
+        "small": [],
+        "tiny": [],
+        "broken": [],
+        "petals": 5,
+        "sparkles": 7,
+        "pointers": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 768,
+        "height": 1024
+      },
+      "heroPlane": {
+        "left": 43.120025634765625,
+        "right": 95.12002563476562,
+        "width": 52,
+        "overlap": false
+      },
+      "landings": [
+        {
+          "id": "couple-title",
+          "top": 25
+        },
+        {
+          "id": "celebrations-title",
+          "top": 24.921875
+        },
+        {
+          "id": "venue-title",
+          "top": 24.796875
+        },
+        {
+          "id": "album-title",
+          "top": 25.421875
+        }
+      ],
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 753,
+        "small": [],
+        "tiny": [],
+        "broken": [],
+        "petals": 18,
+        "sparkles": 28,
+        "pointers": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "heroPlane": {
+        "left": 103.60003662109375,
+        "right": 155.60003662109375,
+        "width": 52,
+        "overlap": false
+      },
+      "landings": [
+        {
+          "id": "couple-title",
+          "top": 24
+        },
+        {
+          "id": "celebrations-title",
+          "top": 24.5
+        },
+        {
+          "id": "venue-title",
+          "top": 25.78125
+        },
+        {
+          "id": "album-title",
+          "top": 25.921875
+        }
+      ],
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1425,
+        "small": [],
+        "tiny": [],
+        "broken": [],
+        "petals": 18,
+        "sparkles": 28,
+        "pointers": [
+          "none",
+          "none",
+          "none",
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    }
+  ],
+  "screens": [
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-hero-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-couple-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-countdown-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-celebrations-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-album-390.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-hero-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-couple-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-countdown-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-celebrations-1440.jpg",
+    "/Users/sujalsunilchaudhary/coding/projects/sneha/work/screenshots/production-album-1440.jpg"
+  ],
+  "uploadFiles": [
+    "public/index.html",
+    "public/og.jpg",
+    "public/photo1.jpg",
+    "public/photo2.jpg",
+    "public/photo3.jpg",
+    "public/photo4.jpg",
+    "public/photo5.jpg",
+    "vercel.json",
+    ".vercelignore"
+  ],
+  "imageOptimization": {
+    "files": [
+      {
+        "file": "photo1.jpg",
+        "before": 186237,
+        "after": 152023,
+        "saved": 34214,
+        "dimensions": [
+          900,
+          1200
+        ]
+      },
+      {
+        "file": "photo2.jpg",
+        "before": 131058,
+        "after": 103420,
+        "saved": 27638,
+        "dimensions": [
+          900,
+          1200
+        ]
+      },
+      {
+        "file": "photo3.jpg",
+        "before": 195838,
+        "after": 162115,
+        "saved": 33723,
+        "dimensions": [
+          1200,
+          800
+        ]
+      },
+      {
+        "file": "photo4.jpg",
+        "before": 231272,
+        "after": 193025,
+        "saved": 38247,
+        "dimensions": [
+          900,
+          1200
+        ]
+      },
+      {
+        "file": "photo5.jpg",
+        "before": 176587,
+        "after": 143692,
+        "saved": 32895,
+        "dimensions": [
+          900,
+          1200
+        ]
+      },
+      {
+        "file": "og.jpg",
+        "before": 153761,
+        "after": 127296,
+        "saved": 26465,
+        "dimensions": [
+          1200,
+          630
+        ]
+      }
+    ],
+    "before": 1074753,
+    "after": 881571,
+    "savedPercent": 18
+  },
+  "performance": {
+    "profile": "390x844, DPR2, 4x CPU, 150ms RTT, 1.6Mbps download, cold cache; local uncompressed HTML",
+    "initial": {
+      "lcpMs": 1992,
+      "cls": 0.01525951528960116,
+      "resourceBytes": 401206,
+      "documentBytes": 119615
+    },
+    "p95FrameMs": 26.099999999999454,
+    "maxFrameMs": 26.200000000000728,
+    "scrollLongTasks": [],
+    "maxScrollLongTaskMs": 0,
+    "imageCount": 8,
+    "broken": [],
+    "cls": 0.01525951528960116,
+    "imagesReadyMs": 10484.099999999627
+  }
+}

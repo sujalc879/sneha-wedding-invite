@@ -85,7 +85,7 @@ offset=data['Time zone offset'];sign=1 if offset[0]=='+' else -1
 fixed_zone=timezone(sign*timedelta(hours=int(offset[1:3]),minutes=int(offset[4:6])))
 main_date=parse_date(data['Main date'],2027);hour,minute=parse_time(data['Main time']) if data['Main time'] else (0,0)
 target=main_date.replace(hour=hour,minute=minute,tzinfo=fixed_zone).isoformat(timespec='seconds')
-check('Countdown independently derived from the wedding date; pending time uses midnight IST',config['countdownTimestamp']==target,target)
+check('Countdown independently derived from the confirmed wedding date/time and fixed IST offset',config['countdownTimestamp']==target,target)
 mapping={'Bride':'bride','Groom':'groom','Name order':'nameOrder','Initials':'initials','Main date':'date','Main time':'time','Venue':'venue','Address':'address','Dress code':'dressCode','Maps link':'maps'}
 check('CONFIG matches exact source fields',all(config[key]==data[item] for item,key in mapping.items()))
 check('Exactly the source functions, in source order',len(config['functions'])==len(functions) and all([event.get(key,'') for key in ['name','date','day','time','venue','dressCode','maps']]==row for event,row in zip(config['functions'],functions)))
@@ -100,7 +100,7 @@ for item,value in main:
     if item=='Site URL':flag='Unknown: og:url and og:image omitted.'
     if 'outfit' in item:flag='AI portrait artwork follows supplied photos; no extra outfit details invented in the invitation.'
     rows.append([item,value or 'EMPTY',display,'YES' if not value or value in html else 'NO',flag])
-rows.append(['Countdown timestamp',data['Main date']+'; '+(data['Main time'] or 'time pending')+'; '+offset,target,'YES','CONFIG.countdownTimestamp is the single editable target; midnight is not a ceremony time.'])
+rows.append(['Countdown timestamp',data['Main date']+'; '+(data['Main time'] or 'time pending')+'; '+offset,target,'YES','CONFIG.countdownTimestamp uses the confirmed ceremony start in fixed-offset IST.'])
 rows.append(['RSVP wa.me href','EMPTY','— omitted —','YES','No personal telephone number fabricated.'])
 main_weekday=datetime.strptime(data['Main date'],'%d %B %Y').strftime('%A');check('Main weekday matches the stated day',main_weekday==data['Main day'],main_weekday)
 rows.append(['Main computed weekday',data['Main day'],main_weekday,'YES' if main_weekday==data['Main day'] else 'FLAG','Computed with Python; never rewritten.'])
@@ -126,8 +126,8 @@ for index,event in enumerate(functions,1):
     if name=='Wedding':check('Wedding function agrees with main date and time',date==data['Main date'] and time==data['Main time'])
 rows.extend([
  ['Calendar end-time rule','Timed events: start only supplied','Start + 3 hours','DERIVED','Hidden constant CONFIG.calendarDurationHours = 3; end times never displayed.'],
- ['Wedding calendar','1 January 2027; time pending','Date-only tentative event; exclusive end 2027-01-02','DERIVED','No midnight ceremony or three-hour wedding duration inferred.'],
- ['Event order','Haldi; Sangeet; Wedding','Haldi; Sangeet; Wedding','YES','Source order retained although Sangeet starts earlier than Haldi.'],
+ ['Wedding calendar',data['Main date']+'; '+data['Main time'],'Timed confirmed event; UTC start 20270101T080500Z','DERIVED','Hidden three-hour end follows the existing calendar constant.'],
+ ['Event order','; '.join(e[0] for e in functions),'; '.join(e['name'] for e in config['functions']),'YES','Production order explicitly requested on 29 November 2026.'],
  ['Haldi year','31st Dec','2026 internally; display unchanged','DERIVED','Year derived from the confirmed wedding and Sangeet dates.'],
  ['Maps URLs','Supplied addresses','Address-search links','DERIVED','Not supplied place-pin links; verify the selected places.'],
  ['Couple artwork','Five source photographs supplied; AI generation requested','Five AI-generated portrait/couple artworks','APPROVED','Originals archived unchanged; generated images metadata stripped. Likeness needs couple review.'],

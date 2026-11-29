@@ -13,12 +13,12 @@ Source: supplied screenshot and user clarification on 28 November 2026. This fil
 | Groom | Sanghpal |
 | Name order | Bride & Groom |
 | Initials | s&s |
-| Blessing |  |
+| Blessing | Namo buddha |
 | Hero subtitle | Wedding Invitation |
 | Hero introduction |  |
 | Main date | 1 January 2027 |
 | Main day | Friday |
-| Main time |  |
+| Main time | 1:35 pm |
 | Time zone offset | +05:30 |
 | Venue | Tirupati mangal karyalay |
 | Address | Tirupati mangal karyalay, itke corner,Tharmal rode , Parli vaijnath,Beed 431515 |
@@ -34,16 +34,16 @@ Source: supplied screenshot and user clarification on 28 November 2026. This fil
 | Site URL |  |
 | Bride outfit |  |
 | Groom outfit |  |
-| Demo label | Invitation preview |
-| Demo notice | AI-generated artwork based on supplied photos. |
+| Demo label |  |
+| Demo notice |  |
 
 ## Functions
 
 | Function | Date | Day | Time | Venue | Dress code | Maps link |
 |---|---|---|---|---|---|---|
-| Haldi | 31st Dec |  | 8.00pm. | near om caching classes, new shivaji nagar, parli vaijnath,Beed 431515 |  | https://www.google.com/maps/search/?api=1&query=near%20om%20caching%20classes%2C%20new%20shivaji%20nagar%2C%20parli%20vaijnath%2CBeed%20431515 |
 | Sangeet | 31 December 2026 |  | 6.00 pm | near om caching classes, new shivaji nagar, parli vaijnath,Beed 431515 |  | https://www.google.com/maps/search/?api=1&query=near%20om%20caching%20classes%2C%20new%20shivaji%20nagar%2C%20parli%20vaijnath%2CBeed%20431515 |
-| Wedding | 1 January 2027 | Friday |  |  |  |  |
+| Haldi | 31st Dec |  | 8.00pm. | near om caching classes, new shivaji nagar, parli vaijnath,Beed 431515 |  | https://www.google.com/maps/search/?api=1&query=near%20om%20caching%20classes%2C%20new%20shivaji%20nagar%2C%20parli%20vaijnath%2CBeed%20431515 |
+| Wedding | 1 January 2027 | Friday | 1:35 pm |  |  |  |
 
 ## Photos
 
@@ -61,7 +61,9 @@ Album order: photo3.jpg, photo4.jpg, photo5.jpg, photo1.jpg, photo2.jpg. The gar
 
 ## Confirmed replies
 
-Wedding time: pending, per the latest user correction on 28 November 2026.
+Wedding time: 1:35 pm, Friday · 1 January 2027, confirmed on 29 November 2026.
+
+Production changes: remove visible preview/AI captions, show Namo buddha, and order functions Sangeet, Haldi, Wedding. Sound enabled for first-time guests, with the existing mute choice preserved.
 
 Sangeet: 31 December 2026, at the Haldi address
 
@@ -70,17 +72,17 @@ Demo cleanup: Yes, keep only confirmed details
 ## Technical derivations and flags
 
 - Visible names use first names only by explicit user instruction on 28 November 2026. Full names are retained only in the non-deployed source archive. Venue wording is copied without spelling or capitalization corrections.
-- 1 January 2027 remains the confirmed main date. The wedding time is pending; the latest correction supersedes the earlier time reply.
-- The countdown temporarily targets the start of 1 January 2027 in IST (Asia/Kolkata), using one configurable fixed-offset timestamp. This is not a ceremony start time.
-- The calendar keeps Wedding as a date-only tentative entry until a time is supplied; Haldi and Sangeet retain their confirmed times.
+- 1 January 2027 and Friday remain confirmed. The wedding time is now confirmed as 1:35 pm; this replaces the previous pending-time state.
+- The single configurable countdown timestamp now uses the confirmed 1:35 pm wedding time in IST (Asia/Kolkata), with explicit +05:30 offset.
+- All three calendar entries use their confirmed start times; the tentative date-only Wedding entry is replaced by the confirmed timed entry.
 - Haldi date displays 31st Dec; its internal year is 2026, consistent with the main date and the confirmed Sangeet date.
 - Sangeet date and Haldi venue were confirmed in the reply: 31 December 2026, at the Haldi address.
-- Events retain screenshot order: Haldi, Sangeet, then the existing Wedding entry. Sangeet is earlier in the day; no event order was silently changed.
+- The user explicitly requested the production order Sangeet, Haldi, Wedding on 29 November 2026; this replaces the earlier screenshot order.
 - Maps search URLs are derived from the exact provided address strings. They are not user-supplied place-pin links and have not been independently verified.
 - Initials s&s and fixed offset +05:30 are retained from the existing details; no initials were supplied in the screenshot.
-- Unconfirmed demo Mehndi, bios, dress codes, blessing, family lines and personal quotes were removed with user approval.
+- Unconfirmed demo Mehndi, bios, dress codes, family lines and personal quotes remain omitted. Namo buddha is the newly supplied blessing, copied exactly as typed.
 - Five real source photographs are archived unchanged; the user requested generated portraits and couple artwork. No skin-tone filter or face reshaping is applied after generation.
-- Timed calendar events use the existing hidden start-plus-three-hours constant. The date-only Wedding entry uses the standard exclusive following-day end date.
+- Timed calendar events use the existing hidden start-plus-three-hours constant; end times are never displayed.
 
 -->
 <html lang="en">
@@ -101,7 +103,7 @@ Demo cleanup: Yes, keep only confirmed details
   <style>
     /* ===== TOKENS AND BASE ===== */
     :root{--paper:#f2e7db;--inset:#eee3d3;--pale:#ead6b8;--gold:#b79d66;--wine:#691617;--ink:#6e2221;--olive:#665010;--leaf:#9e8950;--rose:#d38b6a;--blush:#f4dccf;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'DM Sans',Arial,sans-serif;--max:1160px}
-    *,*::before,*::after{box-sizing:border-box}html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:30px;scrollbar-gutter:stable}body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--sans);overflow-x:clip;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}body.sealed{overflow:hidden;height:100svh}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer}a{color:inherit;text-decoration:none}a,button{min-height:44px}button{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid var(--olive);outline-offset:6px}button{border:0}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}h2{font-size:clamp(42px,5.4vw,64px);letter-spacing:-.03em}h3{font-size:36px}svg{display:block;max-width:100%}img{max-width:100%;display:block}::selection{background:var(--pale);color:var(--wine)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.section{padding:76px 0;position:relative}.section-header{margin-bottom:44px;text-align:center}.section-header .subtitle{margin-top:15px}.eyebrow{font-size:14px;font-weight:500;letter-spacing:.11em;text-transform:uppercase}.subtitle{font:italic 25px/1.4 var(--serif)}.ornament{width:112px;height:26px;margin:22px auto;color:var(--gold)}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 25px;min-height:50px;border:1px solid var(--wine);border-radius:40px;background:var(--wine);color:var(--paper);font-size:14px;font-weight:500;transition:transform .3s,opacity .3s;line-height:1.4}.button:hover{transform:translateY(-3px)}.button svg{width:20px;height:20px;flex:none}.button.secondary{color:var(--wine);background:transparent}.button.light{color:var(--wine);background:var(--paper);border-color:var(--paper)}.button.outline-light{color:var(--paper);border-color:var(--gold);background:transparent}.line-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;border-bottom:1px solid var(--gold);font-size:14px}.line-link svg{width:17px;height:17px}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--delay,0ms)}.reveal.visible{opacity:1;transform:none}#page{position:relative;isolation:isolate}header,main,footer{position:relative;z-index:2}.svg-library{position:absolute;width:0;height:0;overflow:hidden}.paper-pattern{background-image:radial-gradient(circle at 50% 50%,transparent 21px,rgba(183,157,102,.13) 22px,transparent 23px),radial-gradient(circle at 0 0,transparent 21px,rgba(183,157,102,.1) 22px,transparent 23px);background-size:64px 64px}
+    *,*::before,*::after{box-sizing:border-box}html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:0;scrollbar-gutter:stable}body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--sans);overflow-x:clip;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}body.sealed{overflow:hidden;height:100svh}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer}a{color:inherit;text-decoration:none}a,button{min-height:44px}button{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid var(--olive);outline-offset:6px}button{border:0}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}h2{font-size:clamp(42px,5.4vw,64px);letter-spacing:-.03em}h3{font-size:36px}svg{display:block;max-width:100%}img{max-width:100%;display:block}::selection{background:var(--pale);color:var(--wine)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.section{padding:76px 0;position:relative}.section-header{margin-bottom:44px;text-align:center}.section-header .subtitle{margin-top:15px}.eyebrow{font-size:14px;font-weight:500;letter-spacing:.11em;text-transform:uppercase}.subtitle{font:italic 25px/1.4 var(--serif)}.ornament{width:112px;height:26px;margin:22px auto;color:var(--gold)}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 25px;min-height:50px;border:1px solid var(--wine);border-radius:40px;background:var(--wine);color:var(--paper);font-size:14px;font-weight:500;transition:transform .3s,opacity .3s;line-height:1.4}.button:hover{transform:translateY(-3px)}.button svg{width:20px;height:20px;flex:none}.button.secondary{color:var(--wine);background:transparent}.button.light{color:var(--wine);background:var(--paper);border-color:var(--paper)}.button.outline-light{color:var(--paper);border-color:var(--gold);background:transparent}.line-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;border-bottom:1px solid var(--gold);font-size:14px}.line-link svg{width:17px;height:17px}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--delay,0ms)}.reveal.visible{opacity:1;transform:none}#page{position:relative;isolation:isolate}header,main,footer{position:relative;z-index:2}.svg-library{position:absolute;width:0;height:0;overflow:hidden}.paper-pattern{background-image:radial-gradient(circle at 50% 50%,transparent 21px,rgba(183,157,102,.13) 22px,transparent 23px),radial-gradient(circle at 0 0,transparent 21px,rgba(183,157,102,.1) 22px,transparent 23px);background-size:64px 64px}
     #hero:focus{outline:none}
     main{z-index:auto}.section .container,.venue-section .container{position:relative;z-index:2}
     .hero-texture{position:absolute;inset:0;width:100%;height:100%;color:var(--gold);opacity:.14}
@@ -298,6 +300,11 @@ Demo cleanup: Yes, keep only confirmed details
     .footer-names span{display:block}.footer-names .footer-amp{font-size:27px;margin-block:6px}
     @media(max-width:599px){.couple-grid{grid-template-columns:1fr;gap:34px}.couple-amp{position:static;transform:none;grid-row:2;text-align:center;font-size:40px}.portrait-card{width:100%}.portrait-frame{height:330px;max-width:270px}.portrait-card h3{font-size:38px}.names .amp{font-size:34px;margin-block:11px}.venue-facts{grid-template-columns:1fr 1fr}.venue-fact:nth-child(3){grid-column:1/-1;border-left:0;border-top:1px solid rgba(183,157,102,.55);padding-top:22px}.opening-meta{max-width:290px}.hero-venue{max-width:260px;margin-inline:auto}.hero .names{margin-top:30px}}
     @media(max-width:599px){.names .person-name{max-width:min(310px,100%);margin-inline:auto}}
+    /* ===== PRODUCTION NAVIGATION AND MOBILE RENDERING ===== */
+    h2[id]{scroll-margin-top:24px}h2[id]:target{opacity:1;transform:none;transition:none}#hero{scroll-margin-top:0}.hero-copy .blessing{color:var(--wine);margin-bottom:10px}
+    .petal-layer,.glitter-layer,.lantern-layer{contain:layout paint}
+    body.effects-paused .petal,body.effects-paused .sparkle{animation-play-state:paused}
+    @media(max-width:599px){.site-header .brand{margin-inline:auto}.site-header .site-nav{gap:0 12px;flex-wrap:wrap}.site-header .site-nav .desktop-link{display:flex}}
   </style>
 </head>
 <body class="sealed">
@@ -326,8 +333,7 @@ Demo cleanup: Yes, keep only confirmed details
     <!-- ===== HEADER ===== -->
     <header class="site-header">
       <a class="brand" href="#hero" aria-label="Sneha and Sanghpal, back to top">s&amp;s</a>
-      <span class="demo-label">Invitation preview</span>
-      <nav class="site-nav" aria-label="Invitation sections"><a class="desktop-link" href="#couple">The couple</a><a href="#celebrations">Celebrations</a><a href="#venue">The venue</a><a class="desktop-link" href="#album">Moments</a></nav>
+      <nav class="site-nav" aria-label="Invitation sections"><a class="desktop-link" href="#couple-title">The couple</a><a href="#celebrations-title">Celebrations</a><a href="#venue-title">The venue</a><a class="desktop-link" href="#album-title">Moments</a></nav>
     </header>
     <main>
       <!-- ===== HERO ===== -->
@@ -341,11 +347,12 @@ Demo cleanup: Yes, keep only confirmed details
           <svg class="hero-pavilion" viewBox="0 0 340 300"><use href="#pavilion"/></svg><svg class="hero-pavilion right" viewBox="0 0 340 300"><use href="#pavilion"/></svg>
         </div>
         <div class="hero-copy">
+          <p class="blessing">Namo buddha</p>
           <p class="hero-subtitle">Wedding Invitation</p>
           <h1 class="names" id="couple-names"><span class="person-name">Sneha</span><span class="amp">&amp;</span><span class="person-name">Sanghpal</span></h1>
           <p class="hero-date">1 January 2027</p><p class="hero-venue">Tirupati mangal karyalay</p>
-          <a class="button" href="#countdown"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-calendar"/></svg>Save the Date</a>
-          <a class="scroll-hint" href="#couple">Unfold the celebration</a>
+          <a class="button" href="#countdown-title"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-calendar"/></svg>Save the Date</a>
+          <a class="scroll-hint" href="#couple-title">Unfold the celebration</a>
         </div>
         <svg class="hero-bottom" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V54Q80 23 170 70Q230 35 295 75Q380 58 460 84Q600 68 720 88Q855 68 980 84Q1060 55 1145 75Q1210 30 1270 70Q1360 20 1440 54V100Z" fill="currentColor" opacity=".22"/><path d="M0 100V83Q70 50 140 89Q230 71 350 94Q560 81 720 98Q900 80 1090 94Q1200 70 1290 89Q1370 50 1440 83V100Z" fill="currentColor" opacity=".32"/></svg>
       </section>
@@ -356,12 +363,12 @@ Demo cleanup: Yes, keep only confirmed details
         <div class="couple-grid"><span class="couple-amp" aria-hidden="true">&amp;</span>
           <article class="portrait-card reveal"><div class="portrait-frame"><img class="portrait-art" src="photo1.jpg" alt="AI-generated painted portrait of Sneha in a burgundy sari with gold earrings" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 35%"></div><div class="eyebrow">The bride</div><h3>Sneha</h3></article>
           <article class="portrait-card reveal" style="--delay:120ms"><div class="portrait-frame"><img class="portrait-art" src="photo2.jpg" alt="AI-generated painted portrait of Sanghpal in an ivory shirt" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 32%"></div><div class="eyebrow">The groom</div><h3>Sanghpal</h3></article>
-        </div><p class="portrait-note reveal">AI portraits based on photographs</p>
+        </div>
       </div></section>
       <!-- ===== COUNTDOWN ===== -->
       <section class="countdown-section" id="countdown" aria-labelledby="countdown-title"><div class="container"><div class="countdown-box reveal">
         <h2 id="countdown-title">Counting down to forever</h2><div class="countdown" id="countdown-timer" role="timer" aria-live="off"><div class="countdown-cell"><span class="countdown-value" data-unit="days">00</span><span class="countdown-label">Days</span></div><span class="countdown-separator" aria-hidden="true">:</span><div class="countdown-cell"><span class="countdown-value" data-unit="hours">00</span><span class="countdown-label">Hours</span></div><span class="countdown-separator" aria-hidden="true">:</span><div class="countdown-cell"><span class="countdown-value" data-unit="minutes">00</span><span class="countdown-label">Minutes</span></div><span class="countdown-separator" aria-hidden="true">:</span><div class="countdown-cell"><span class="countdown-value" data-unit="seconds">00</span><span class="countdown-label">Seconds</span></div></div>
-        <p class="sr-only" id="countdown-description">Countdown to 1 January 2027 in IST (Asia/Kolkata).</p><p class="countdown-foot"><span>Friday · 1 January 2027</span><span class="time-pending">Wedding time to be confirmed</span></p>
+        <p class="sr-only" id="countdown-description">Countdown to 1 January 2027 in IST (Asia/Kolkata).</p><p class="countdown-foot">Friday · 1 January 2027 · 1:35 pm</p>
       </div></div></section>
       <!-- ===== CELEBRATIONS ===== -->
       <section class="section celebrations" id="celebrations" aria-labelledby="celebrations-title"><div class="container celebration-layout">
@@ -371,16 +378,16 @@ Demo cleanup: Yes, keep only confirmed details
       <!-- ===== VENUE ===== -->
       <section class="venue-section" id="venue" aria-labelledby="venue-title"><div class="container">
         <div class="section-header"><h2 class="reveal" id="venue-title">A place to remember</h2><p class="subtitle reveal">The venue</p><svg class="ornament reveal" viewBox="0 0 140 30" aria-hidden="true"><use href="#divider"/></svg></div>
-        <div class="venue-facts"><div class="venue-fact reveal"><span class="fact-label">Date</span><span class="fact-value">1 January 2027</span></div><div class="venue-fact reveal"><span class="fact-label">Time</span><span class="fact-value">To be confirmed</span></div><div class="venue-fact reveal"><span class="fact-label">Venue</span><span class="fact-value">Tirupati mangal karyalay</span></div></div>
+        <div class="venue-facts"><div class="venue-fact reveal"><span class="fact-label">Date</span><span class="fact-value">1 January 2027</span></div><div class="venue-fact reveal"><span class="fact-label">Time</span><span class="fact-value">1:35 pm</span></div><div class="venue-fact reveal"><span class="fact-label">Venue</span><span class="fact-value">Tirupati mangal karyalay</span></div></div>
         <div class="venue-layout"><div class="venue-copy reveal"><h3>Tirupati mangal karyalay</h3><address>Tirupati mangal karyalay, itke corner,Tharmal rode , Parli vaijnath,Beed 431515</address><div class="venue-buttons"><a class="button light" href="https://www.google.com/maps/search/?api=1&amp;query=Tirupati%20mangal%20karyalay%2C%20itke%20corner%2CTharmal%20rode%20%2C%20Parli%20vaijnath%2CBeed%20431515" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-pin"/></svg>Get Directions</a><button class="button outline-light" id="download-calendar" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-calendar"/></svg>Add to Calendar</button></div><svg class="venue-palace" viewBox="0 0 340 190" aria-hidden="true"><use href="#palace-line"/></svg></div>
           <div class="reveal"><a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=Tirupati%20mangal%20karyalay%2C%20itke%20corner%2CTharmal%20rode%20%2C%20Parli%20vaijnath%2CBeed%20431515" target="_blank" rel="noopener noreferrer" aria-label="Open directions to Tirupati mangal karyalay in Google Maps"><svg class="map-art" viewBox="0 0 440 320" role="img" aria-label="Decorative illustrated map with roads and a pin for Tirupati mangal karyalay"><use href="#illustrated-map"/></svg><div class="map-caption"><strong>Tirupati mangal karyalay</strong><span>Open map</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-pin"/></svg></div></a><p class="map-note">Illustrated map · Use directions for navigation</p></div>
         </div>
       </div></section>
       <!-- ===== ALBUM ===== -->
-      <section class="section" id="album" aria-labelledby="album-title"><div class="container"><div class="section-header"><h2 class="reveal" id="album-title">Little moments, forever</h2><p class="subtitle reveal">The portrait collection</p><svg class="ornament reveal" viewBox="0 0 140 30" aria-hidden="true"><use href="#divider"/></svg></div><div class="album-grid" id="album-grid"></div><p class="album-note reveal">AI-generated artwork · Tap a frame to explore</p></div></section>
+      <section class="section" id="album" aria-labelledby="album-title"><div class="container"><div class="section-header"><h2 class="reveal" id="album-title">Little moments, forever</h2><p class="subtitle reveal">The portrait collection</p><svg class="ornament reveal" viewBox="0 0 140 30" aria-hidden="true"><use href="#divider"/></svg></div><div class="album-grid" id="album-grid"></div><p class="album-note reveal">Tap a frame to explore</p></div></section>
     </main>
     <!-- ===== FOOTER ===== -->
-    <footer class="site-footer"><div class="footer-couple reveal"><img src="photo5.jpg" alt="AI-generated painted portrait of Sneha and Sanghpal smiling together" width="900" height="1200" loading="lazy" decoding="async"></div><p class="footer-names reveal"><span>Sneha</span><span class="footer-amp"> &amp; </span><span>Sanghpal</span></p><div class="footer-details reveal"><p>1 January 2027</p><p>Tirupati mangal karyalay</p></div><div class="wish-launcher reveal" id="wish-launcher"><div class="wish-lantern" id="wish-lantern" aria-hidden="true"><span class="wish-lantern-halo"></span><svg viewBox="0 0 80 112"><path d="M23 9Q40 3 57 9L65 85Q40 99 15 85Z" fill="var(--paper)"/><g clip-path="url(#wish-paper-clip)"><rect class="wish-lantern-charge" x="10" y="4" width="60" height="96" fill="url(#wish-lantern-glow)"/></g><use href="#wish-lantern-frame"/></svg></div><button class="button secondary" id="release-lanterns" type="button" aria-describedby="lantern-hint" aria-disabled="false" data-wish-state="idle"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-lantern"/></svg>Release a Wish Lantern</button><p class="wish-hint" id="lantern-hint">Press and hold, or hold Space, to fill the glow.</p><span class="sr-only" id="wish-progress" role="progressbar" aria-label="Lantern glow" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></span><p class="lantern-status" id="lantern-status" role="status" aria-live="polite"></p></div><p class="demo-notice">AI-generated artwork based on supplied photos.</p><p class="footer-monogram" aria-hidden="true">s&amp;s</p></footer>
+    <footer class="site-footer"><div class="footer-couple reveal"><img src="photo5.jpg" alt="AI-generated painted portrait of Sneha and Sanghpal smiling together" width="900" height="1200" loading="lazy" decoding="async"></div><p class="footer-names reveal"><span>Sneha</span><span class="footer-amp"> &amp; </span><span>Sanghpal</span></p><div class="footer-details reveal"><p>1 January 2027</p><p>Tirupati mangal karyalay</p></div><div class="wish-launcher reveal" id="wish-launcher"><div class="wish-lantern" id="wish-lantern" aria-hidden="true"><span class="wish-lantern-halo"></span><svg viewBox="0 0 80 112"><path d="M23 9Q40 3 57 9L65 85Q40 99 15 85Z" fill="var(--paper)"/><g clip-path="url(#wish-paper-clip)"><rect class="wish-lantern-charge" x="10" y="4" width="60" height="96" fill="url(#wish-lantern-glow)"/></g><use href="#wish-lantern-frame"/></svg></div><button class="button secondary" id="release-lanterns" type="button" aria-describedby="lantern-hint" aria-disabled="false" data-wish-state="idle"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-lantern"/></svg>Release a Wish Lantern</button><p class="wish-hint" id="lantern-hint">Press and hold, or hold Space, to fill the glow.</p><span class="sr-only" id="wish-progress" role="progressbar" aria-label="Lantern glow" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></span><p class="lantern-status" id="lantern-status" role="status" aria-live="polite"></p></div><p class="footer-monogram" aria-hidden="true">s&amp;s</p></footer>
     <!-- ===== PLANE ===== -->
     <svg class="flight-layer effect-layer" id="flight-layer" aria-hidden="true"><defs><path id="flight-track"/><clipPath id="clip-travelled"><rect id="travelled-rect" x="0" y="0" width="2000" height="0"/></clipPath><clipPath id="clip-upcoming"><rect id="upcoming-rect" x="0" y="0" width="2000" height="0"/></clipPath></defs><use class="flight-line" href="#flight-track" clip-path="url(#clip-upcoming)"/><use class="flight-trail" href="#flight-track" clip-path="url(#clip-travelled)"/></svg>
     <svg class="paper-plane effect-layer" id="paper-plane" viewBox="0 0 80 60" aria-hidden="true"><path d="M12 29L76 8 53 53 42 34 12 29Z" fill="var(--paper)" stroke="var(--gold)" stroke-width="1.5"/><path d="M42 34L76 8 34 28 42 34ZM42 34L40 47 48 43" fill="var(--pale)" stroke="var(--gold)" stroke-width="1.2"/><path d="M8 45C1 39 0 47 8 51C16 45 14 39 8 45Z" fill="var(--wine)" opacity=".75"/></svg>
@@ -420,14 +427,14 @@ Demo cleanup: Yes, keep only confirmed details
     "groom": "Sanghpal",
     "nameOrder": "Bride & Groom",
     "initials": "s&s",
-    "blessing": "",
+    "blessing": "Namo buddha",
     "subtitle": "Wedding Invitation",
     "date": "1 January 2027",
     "day": "Friday",
-    "time": "",
+    "time": "1:35 pm",
     "offset": "+05:30",
     // Countdown only: update this ONE timestamp later. Keep the explicit +05:30 offset for IST / Asia/Kolkata.
-    "countdownTimestamp": "2027-01-01T00:00:00+05:30",
+    "countdownTimestamp": "2027-01-01T13:35:00+05:30",
     "venue": "Tirupati mangal karyalay",
     "address": "Tirupati mangal karyalay, itke corner,Tharmal rode , Parli vaijnath,Beed 431515",
     "dressCode": "",
@@ -438,40 +445,39 @@ Demo cleanup: Yes, keep only confirmed details
     "wishLantern": {"holdMs":1200,"flightMs":4000,"dimMs":320},
     "intro": {"durationMs":1600,"fadeStartMs":1200,"flapStartMs":180,"cardStartMs":680,"fragmentCleanupMs":760,"reducedDurationMs":300,"skipDurationMs":240,"vibrationMs":15,"chimeSeconds":1.9,"chimeGain":0.08}
     ,"functions":[
-    {
-        "name": "Haldi",
-        "date": "31st Dec",
-        "day": "",
-        "time": "8.00pm.",
-        "iso": "2026-12-31T20:00:00+05:30",
-        "venue": "near om caching classes, new shivaji nagar, parli vaijnath,Beed 431515",
-        "dressCode": "",
-        "maps": "https://www.google.com/maps/search/?api=1&query=near%20om%20caching%20classes%2C%20new%20shivaji%20nagar%2C%20parli%20vaijnath%2CBeed%20431515",
-        "icon": "event-haldi"
-    },
-    {
-        "name": "Sangeet",
-        "date": "31 December 2026",
-        "day": "",
-        "time": "6.00 pm",
-        "iso": "2026-12-31T18:00:00+05:30",
-        "venue": "near om caching classes, new shivaji nagar, parli vaijnath,Beed 431515",
-        "dressCode": "",
-        "maps": "https://www.google.com/maps/search/?api=1&query=near%20om%20caching%20classes%2C%20new%20shivaji%20nagar%2C%20parli%20vaijnath%2CBeed%20431515",
-        "icon": "event-sangeet"
-    },
-    {
-        "name": "Wedding",
-        "date": "1 January 2027",
-        "day": "Friday",
-        "time": "",
-        "iso": "",
-        "calendarDate": "2027-01-01",
-        "venue": "",
-        "dressCode": "",
-        "maps": "",
-        "icon": "event-wedding"
-    }
+      {
+            "name": "Sangeet",
+            "date": "31 December 2026",
+            "day": "",
+            "time": "6.00 pm",
+            "iso": "2026-12-31T18:00:00+05:30",
+            "venue": "near om caching classes, new shivaji nagar, parli vaijnath,Beed 431515",
+            "dressCode": "",
+            "maps": "https://www.google.com/maps/search/?api=1&query=near%20om%20caching%20classes%2C%20new%20shivaji%20nagar%2C%20parli%20vaijnath%2CBeed%20431515",
+            "icon": "event-sangeet"
+      },
+      {
+            "name": "Haldi",
+            "date": "31st Dec",
+            "day": "",
+            "time": "8.00pm.",
+            "iso": "2026-12-31T20:00:00+05:30",
+            "venue": "near om caching classes, new shivaji nagar, parli vaijnath,Beed 431515",
+            "dressCode": "",
+            "maps": "https://www.google.com/maps/search/?api=1&query=near%20om%20caching%20classes%2C%20new%20shivaji%20nagar%2C%20parli%20vaijnath%2CBeed%20431515",
+            "icon": "event-haldi"
+      },
+      {
+            "name": "Wedding",
+            "date": "1 January 2027",
+            "day": "Friday",
+            "time": "1:35 pm",
+            "iso": "2027-01-01T13:35:00+05:30",
+            "venue": "",
+            "dressCode": "",
+            "maps": "",
+            "icon": "event-wedding"
+      }
 ],
     // Reviewed AI-generated artworks from the supplied couple photographs.
     gallery:[
@@ -538,9 +544,9 @@ Demo cleanup: Yes, keep only confirmed details
   const envelopeStage=$('envelope-stage'),soundToggle=$('sound-toggle');
   const ChimeContext=window.AudioContext||window.webkitAudioContext;
   const chimePreferenceKey='wedding-chime-enabled';
-  let soundEnabled=false,chimeContext=null,chimeMaster=null,chimeIdleTimer=0;
+  let soundEnabled=true,chimeContext=null,chimeMaster=null,chimeIdleTimer=0;
   const activeChimes=new Set();
-  try{soundEnabled=localStorage.getItem(chimePreferenceKey)==='1';}catch(error){soundEnabled=false;}
+  try{const savedChime=localStorage.getItem(chimePreferenceKey);soundEnabled=savedChime===null||savedChime==='1';}catch(error){soundEnabled=true;}
   function updateSoundToggle(){soundToggle.setAttribute('aria-pressed',String(soundEnabled));soundToggle.title=soundEnabled?'Mute soft chime':'Enable soft chime';$('sound-status').textContent=soundEnabled?'Sound enabled':'Sound muted';}
   function saveSoundPreference(){try{localStorage.setItem(chimePreferenceKey,soundEnabled?'1':'0');}catch(error){}}
   function silenceChime(){clearTimeout(chimeIdleTimer);if(!chimeContext||chimeContext.state==='closed')return;const now=chimeContext.currentTime;chimeMaster.gain.cancelScheduledValues(now);chimeMaster.gain.setTargetAtTime(0,now,.012);activeChimes.forEach(node=>{try{node.oscillator.stop(now+.06);}catch(error){}});chimeIdleTimer=setTimeout(()=>{if(chimeContext&&chimeContext.state==='running')chimeContext.suspend().catch(()=>{});},90);}
@@ -579,7 +585,7 @@ Demo cleanup: Yes, keep only confirmed details
   function updateCountdown(){if(!Number.isFinite(countdownTarget)){if(!$('countdown-timer').querySelector('.countdown-pending'))$('countdown-timer').replaceChildren(element('p','countdown-pending','Wedding time to be confirmed'));return;}const remaining=countdownTarget-Date.now();if(remaining<=0){if(!countdownFinished){countdownFinished=true;settleCountdownFlips();const timer=$('countdown-timer');timer.setAttribute('role','status');timer.setAttribute('aria-live','polite');timer.replaceChildren(element('p','today-message',"Today's the day"));confettiPending=!reducedMotion;}clearTimeout(countdownInterval);countdownInterval=0;maybeCelebrateCountdown();return;}const total=Math.ceil(remaining/1000),values={days:Math.floor(total/86400),hours:Math.floor(total%86400/3600),minutes:Math.floor(total%3600/60),seconds:total%60},animate=opened&&countdownVisible&&!document.hidden&&!reducedMotion;countdownCells.forEach(cell=>setCountdownValue(cell,String(values[cell.dataset.unit]).padStart(2,'0'),animate));}
   function resumeCountdown(){clearTimeout(countdownInterval);countdownInterval=0;updateCountdown();if(countdownTarget>Date.now()&&!document.hidden)countdownInterval=setTimeout(resumeCountdown,Math.min(1000,countdownTarget-Date.now()));}
   const countdownObserver=new IntersectionObserver(entries=>{countdownVisible=entries[0].isIntersecting;if(!countdownVisible)settleCountdownFlips();else maybeCelebrateCountdown();},{threshold:.15});countdownObserver.observe($('countdown-timer').closest('.countdown-box'));
-  if(Number.isFinite(countdownTarget))$('countdown-description').textContent='Countdown to '+CONFIG.date+' at '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false}).format(countdownTarget)+' IST (Asia/Kolkata). Wedding time to be confirmed.';
+  if(Number.isFinite(countdownTarget))$('countdown-description').textContent='Countdown to '+CONFIG.date+' at '+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true}).format(countdownTarget)+' IST (Asia/Kolkata).';
   document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(countdownInterval);countdownInterval=0;settleCountdownFlips();clearGoldConfetti();}else resumeCountdown();});resumeCountdown();
   /* ===== CALENDAR: CRLF, UTF-8 OCTET FOLDING, ONE EVENT PER FUNCTION ===== */
   function icsEscape(value){return String(value).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,');}
@@ -599,22 +605,23 @@ Demo cleanup: Yes, keep only confirmed details
   $('lightbox').addEventListener('click',event=>{if(event.target===$('lightbox')){const rect=$('lightbox').getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)closeLightbox();}});
   $('lightbox-media').addEventListener('pointerdown',event=>{swipeX=event.clientX;},{passive:true});$('lightbox-media').addEventListener('pointerup',event=>{if(swipeX!==null&&Math.abs(event.clientX-swipeX)>45)showImage(activeImage+(event.clientX<swipeX?1:-1));swipeX=null;},{passive:true});$('lightbox-media').addEventListener('pointercancel',()=>{swipeX=null;},{passive:true});
   /* ===== PLANE: MONOTONIC BEZIERS, LENGTH LOOKUP, ONE SHARED SCROLL LOOP ===== */
-  let pathTable=[],pathHeight=0,pathRAF=0,scrollRAF=0,lastScroll=-1,planeAngle=null;
+  let pathTable=[],pathHeight=0,pathRAF=0,scrollRAF=0,lastScroll=-1,planeAngle=null,flightGeometry='';
   function schedulePath(){if(!pathRAF)pathRAF=requestAnimationFrame(()=>{pathRAF=0;buildFlightPath();});}
-  function buildFlightPath(){const w=document.documentElement.clientWidth,h=document.body.scrollHeight,v=innerHeight;const heroEnd=$('hero').offsetTop+$('hero').offsetHeight+45;const edge=innerWidth<600?24:Math.max(34,w*.09);const firstY=Math.max(heroEnd,v);const step=v*.7;let x=edge,y=0;let d='M '+x+' 0 C '+x+' '+firstY*.5+' '+x+' '+firstY*.5+' '+x+' '+firstY;y=firstY;let side=true;while(y<h){const nextY=Math.min(y+step,h);const nextX=side?w*.9:w*.1;d+=' C '+x+' '+(y+(nextY-y)/2)+' '+nextX+' '+(nextY-(nextY-y)/2)+' '+nextX+' '+nextY;x=nextX;y=nextY;side=!side;}$('flight-track').setAttribute('d',d);$('flight-layer').setAttribute('height',h);$('flight-layer').setAttribute('viewBox','0 0 '+w+' '+h);pathHeight=h;const track=$('flight-track'),length=track.getTotalLength();pathTable=[];for(let at=0;at<length;at+=8){const p=track.getPointAtLength(at);pathTable.push({x:p.x,y:p.y});}const end=track.getPointAtLength(length);pathTable.push({x:end.x,y:end.y});$('travelled-rect').setAttribute('width',w);$('upcoming-rect').setAttribute('width',w);lastScroll=-1;requestScroll();}
+  function buildFlightPath(){const w=document.documentElement.clientWidth,h=document.body.scrollHeight,v=innerHeight;const heroEnd=$('hero').offsetTop+$('hero').offsetHeight+45;const geometry=[w,h,v,heroEnd].join('|');if(geometry===flightGeometry){requestScroll();return;}flightGeometry=geometry;const edge=innerWidth<600?24:Math.max(34,w*.09);const firstY=Math.max(heroEnd,v);const step=v*.7;let x=edge,y=0;let d='M '+x+' 0 C '+x+' '+firstY*.5+' '+x+' '+firstY*.5+' '+x+' '+firstY;y=firstY;let side=true;while(y<h){const nextY=Math.min(y+step,h);const nextX=side?w*.9:w*.1;d+=' C '+x+' '+(y+(nextY-y)/2)+' '+nextX+' '+(nextY-(nextY-y)/2)+' '+nextX+' '+nextY;x=nextX;y=nextY;side=!side;}$('flight-track').setAttribute('d',d);$('flight-layer').setAttribute('height',h);$('flight-layer').setAttribute('viewBox','0 0 '+w+' '+h);pathHeight=h;const track=$('flight-track'),length=track.getTotalLength();pathTable=[];for(let at=0;at<length;at+=8){const p=track.getPointAtLength(at);pathTable.push({x:p.x,y:p.y});}const end=track.getPointAtLength(length);pathTable.push({x:end.x,y:end.y});$('travelled-rect').setAttribute('width',w);$('upcoming-rect').setAttribute('width',w);lastScroll=-1;requestScroll();}
   function lookupAtY(y){if(pathTable.length<2)return null;let low=0,high=pathTable.length-1;while(high-low>1){const middle=(low+high)>>1;if(pathTable[middle].y<y)low=middle;else high=middle;}const a=pathTable[low],b=pathTable[high],t=Math.max(0,Math.min(1,(y-a.y)/(b.y-a.y||1)));return{x:a.x+(b.x-a.x)*t,angle:Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI};}
   function requestScroll(){if(!scrollRAF)scrollRAF=requestAnimationFrame(updateScroll);}
-  function updateScroll(){scrollRAF=0;if(!opened)return;const scroll=window.scrollY;const point=lookupAtY(scroll+innerHeight*.42);let easing=false;if(point){let delta=planeAngle===null?0:((point.angle-planeAngle+540)%360)-180;if(planeAngle===null||reducedMotion)planeAngle=point.angle;else{planeAngle+=delta*.18;easing=Math.abs(delta)>.15;}const center=Math.max(innerWidth<600?24:35,Math.min(document.documentElement.clientWidth-35,point.x));$('paper-plane').style.transform='translate3d('+(center-(innerWidth<600?28:34))+'px,0,0) rotate('+planeAngle+'deg)';if(scroll!==lastScroll){const pageY=scroll+innerHeight*.42;$('travelled-rect').setAttribute('height',pageY);$('upcoming-rect').setAttribute('y',pageY);$('upcoming-rect').setAttribute('height',Math.max(0,pathHeight-pageY));if(!reducedMotion)$('hero-backdrop').style.transform='translate3d(0,'+Math.min(scroll,$('hero').offsetHeight)*.35+'px,0)';lastScroll=scroll;}}if(easing)requestScroll();}
-  window.addEventListener('scroll',()=>{cancelWishHold();requestScroll();},{passive:true});window.addEventListener('resize',()=>{cancelWishHold();finishWishFlight();schedulePath();resizeGlow();startParticles();},{passive:true});new ResizeObserver(schedulePath).observe(document.body);document.fonts.ready.then(schedulePath);Array.from(document.images).forEach(img=>{img.addEventListener('load',schedulePath,{once:true});});
+  function updateScroll(){scrollRAF=0;if(!opened||document.hidden)return;const scroll=window.scrollY;const point=lookupAtY(scroll+innerHeight*.42);let easing=false;if(point){let delta=planeAngle===null?0:((point.angle-planeAngle+540)%360)-180;if(planeAngle===null||reducedMotion)planeAngle=point.angle;else{planeAngle+=delta*.18;easing=Math.abs(delta)>.15;}const center=Math.max(innerWidth<600?24:35,Math.min(document.documentElement.clientWidth-35,point.x));$('paper-plane').style.transform='translate3d('+(center-(innerWidth<600?28:34))+'px,0,0) rotate('+planeAngle+'deg)';if(scroll!==lastScroll){const pageY=scroll+innerHeight*.42;$('travelled-rect').setAttribute('height',pageY);$('upcoming-rect').setAttribute('y',pageY);$('upcoming-rect').setAttribute('height',Math.max(0,pathHeight-pageY));if(!reducedMotion)$('hero-backdrop').style.transform='translate3d(0,'+Math.min(scroll,$('hero').offsetHeight)*.35+'px,0)';lastScroll=scroll;}}if(easing)requestScroll();}
+  let viewportResizeTimer=0;window.addEventListener('scroll',()=>{cancelWishHold();requestScroll();},{passive:true});window.addEventListener('resize',()=>{cancelWishHold();finishWishFlight();clearTimeout(viewportResizeTimer);viewportResizeTimer=setTimeout(()=>{schedulePath();resizeGlow();startParticles();},120);},{passive:true});new ResizeObserver(schedulePath).observe(document.body);document.fonts.ready.then(schedulePath);Array.from(document.images).forEach(img=>{img.addEventListener('load',schedulePath,{once:true});});
   /* ===== PETALS AND GLITTER ===== */
   let particleMode='';
-  function startParticles(){if(!opened)return;const mode=reducedMotion?'off':innerWidth<600?'phone':'desktop';if(mode===particleMode)return;particleMode=mode;$('petals').replaceChildren();$('glitter').replaceChildren();if(mode==='off')return;const phone=mode==='phone';for(let n=0;n<(phone?10:18);n++){const petal=element('i','petal');petal.style.left=((n*31.7)%100)+'%';petal.style.setProperty('--duration',(19+n%7*2)+'s');petal.style.setProperty('--delay',(-n*2.7)+'s');$('petals').append(petal);}for(let n=0;n<(phone?14:28);n++){const sparkle=element('i','sparkle');sparkle.style.left=((n*37.1+6)%95)+'%';sparkle.style.top=((n*19.7+5)%95)+'%';sparkle.style.setProperty('--duration',(4.5+n%6)+'s');sparkle.style.setProperty('--delay',(-n*.67)+'s');$('glitter').append(sparkle);}}
+  function startParticles(){if(!opened)return;const mode=reducedMotion?'off':innerWidth<600?'phone':'desktop';if(mode===particleMode)return;particleMode=mode;$('petals').replaceChildren();$('glitter').replaceChildren();if(mode==='off')return;const phone=mode==='phone';for(let n=0;n<(phone?5:18);n++){const petal=element('i','petal');petal.style.left=((n*31.7)%100)+'%';petal.style.setProperty('--duration',(19+n%7*2)+'s');petal.style.setProperty('--delay',(-n*2.7)+'s');$('petals').append(petal);}for(let n=0;n<(phone?7:28);n++){const sparkle=element('i','sparkle');sparkle.style.left=((n*37.1+6)%95)+'%';sparkle.style.top=((n*19.7+5)%95)+'%';sparkle.style.setProperty('--duration',(4.5+n%6)+'s');sparkle.style.setProperty('--delay',(-n*.67)+'s');$('glitter').append(sparkle);}}
   /* ===== CANDLE-GLOW CANVAS: DPR <= 2; SLEEPS WHEN IDLE ===== */
   const glow=$('glow'),context=glow.getContext('2d');let glowPoints=[],glowRAF=0,lastGlow=0;
-  function resizeGlow(){const dpr=Math.min(devicePixelRatio||1,2);glow.width=Math.round(innerWidth*dpr);glow.height=Math.round(innerHeight*dpr);context.setTransform(dpr,0,0,dpr,0,0);}
-  function addGlow(event){if(reducedMotion||!opened)return;const now=performance.now();if(event.type==='pointermove'&&now-lastGlow<35)return;lastGlow=now;glowPoints.push({x:event.clientX,y:event.clientY,born:now,touch:event.pointerType==='touch'});if(glowPoints.length>18)glowPoints.shift();if(!glowRAF)glowRAF=requestAnimationFrame(drawGlow);}
+  function resizeGlow(){const dpr=Math.min(devicePixelRatio||1,innerWidth<600?1.5:2);glow.width=Math.round(innerWidth*dpr);glow.height=Math.round(innerHeight*dpr);context.setTransform(dpr,0,0,dpr,0,0);}
+  function addGlow(event){if(reducedMotion||!opened||document.hidden)return;const now=performance.now();if(event.type==='pointermove'&&now-lastGlow<35)return;lastGlow=now;glowPoints.push({x:event.clientX,y:event.clientY,born:now,touch:event.pointerType==='touch'});if(glowPoints.length>18)glowPoints.shift();if(!glowRAF)glowRAF=requestAnimationFrame(drawGlow);}
   function drawGlow(now){glowRAF=0;context.clearRect(0,0,innerWidth,innerHeight);glowPoints=glowPoints.filter(point=>now-point.born<700);glowPoints.forEach(point=>{const t=(now-point.born)/700;const radius=point.touch?15+t*60:45;const alpha=(1-t)*.09*(.92+.08*Math.sin(now*.015));const gradient=context.createRadialGradient(point.x,point.y,0,point.x,point.y,radius);gradient.addColorStop(0,'rgba(183,157,102,'+alpha+')');gradient.addColorStop(1,'rgba(183,157,102,0)');context.fillStyle=gradient;context.fillRect(point.x-radius,point.y-radius,radius*2,radius*2);});if(glowPoints.length&&!reducedMotion)glowRAF=requestAnimationFrame(drawGlow);}
   window.addEventListener('pointermove',event=>{if(event.pointerType!=='touch')addGlow(event);},{passive:true});window.addEventListener('pointerdown',event=>{if(event.pointerType==='touch')addGlow(event);},{passive:true});resizeGlow();
+  document.addEventListener('visibilitychange',()=>{document.body.classList.toggle('effects-paused',document.hidden);if(document.hidden){glowPoints=[];cancelAnimationFrame(glowRAF);glowRAF=0;context.clearRect(0,0,innerWidth,innerHeight);}else requestScroll();});
   /* ===== WISH LANTERN: HOLD, CANCEL, RELEASE, RESET ===== */
   const wishButton=$('release-lanterns'),wishLauncher=$('wish-launcher'),wishLantern=$('wish-lantern');
   let wishState='idle',wishSource=null,wishPointerId=null,wishSpaceDown=false,wishStarted=0,wishRAF=0,wishFlightTimer=0,wishFlightAnimation=null,wishFlyingLantern=null,wishBounds=null;
